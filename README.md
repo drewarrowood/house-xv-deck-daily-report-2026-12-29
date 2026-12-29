@@ -5,12 +5,15 @@
 - [Dec 29, 2026 Deck-Only Daily Report](https://drewarrowood.github.io/house-xv-deck-daily-report-2026-12-29/)
 - [Deck Newspaper Directory](https://drewarrowood.github.io/house-xv-deck-daily-report-2026-12-29/directory.html)
 
-The daily news report for Tuesday, December 29, 2026, covering the seated members of the House XV deck only — updated for the newly minted members, card moves, and Reversed seats.
+The daily news report for Tuesday, December 29, 2026, covering the seated members of the House XV deck only — updated for the newly minted members, card moves, and Reversed seats. Each reporting member chose their own items and wrote a note in their own voice. Headlines are the publications' own and remain theirs.
 
 ## Coverage
 
-- **85/85** seated deck members reported (**72** upright, **13** Reversed)
-- **255** verified live items, three per member, zero repeats from December 28
+- **85/85** seated deck members reported
+- Roster: **72** upright, **13** Reversed
+- **255** items, chosen by the members (**255** distinct article URLs)
+- No item repeats an article or headline from December 28. René Descartes and Émilie du Châtelet chose the same story, “Du paracétamol 100 % français dans les pharmacies en juillet : ce que ça va changer pour les patients”; both picks are kept with each member's own note.
+- Links were checked on December 29, 2026. Some responses did not confirm that the article opened, and those links were retained because they were not confirmed dead: 4 × 403 (access restricted), 3 × 429 (rate limited). No confirmed dead links were found.
 - **6** upright seats are vacant (8 of Wands, Princess of Wands, Prince of Wands, 9 of Cups, 4 of Swords, 7 of Swords)
 - **4** non-deck members are excluded
 
@@ -30,7 +33,7 @@ The daily news report for Tuesday, December 29, 2026, covering the seated member
 
 ## Translations
 
-**84** of the 255 items are in a language other than English (German 26, French 17, Italian 14, Greek 5, Arabic 4, Chinese 4, Russian 4, Dutch 4, Swedish 2, Japanese 2, Polish 1, Spanish 1). Each carries a quick English translation of its headline and a “Read in English ↗” link to Google Translate. Live search matches both original headlines and English translations.
+**115** of the 255 items are in a language other than English (German 40, French 20, Italian 16, Greek 9, Chinese 7, Arabic 5, Dutch 5, Russian 3, Swedish 3, Japanese 3, Polish 2, Spanish 2). Each carries a quick English translation of its headline and a “Read in English ↗” link to Google Translate. Live search matches both original headlines and English translations. Every note is in English or carries an English rendering of its other-language passages. For 3 notes, the editor added a translation of an opening sentence, marked as an added translation.
 
 In the directory, **115** non-English source links carry a “Translate ↗” link to Google Translate.
 
