@@ -1,0 +1,2854 @@
+{
+  "title": "House XV Deck-Only Daily Report",
+  "date": "2026-12-29",
+  "scope": "deck-only",
+  "seated_deck_members": 85,
+  "upright_members": 72,
+  "reversed_members": 13,
+  "reported_members": 85,
+  "missing": [],
+  "vacant_upright_seats": [
+    "8 of Wands · Swiftness (unminted)",
+    "Princess of Wands (open)",
+    "Prince of Wands (open; Lord Byron assigned, unminted)",
+    "9 of Cups · Happiness (open)",
+    "4 of Swords · Truce (open)",
+    "7 of Swords · Futility (open)"
+  ],
+  "excluded_non_deck_members": 4,
+  "total_items": 255,
+  "non_english_items": 84,
+  "non_english_by_language": {
+    "de": 26,
+    "fr": 17,
+    "it": 14,
+    "el": 5,
+    "ar": 4,
+    "zh": 4,
+    "ru": 4,
+    "nl": 4,
+    "sv": 2,
+    "ja": 2,
+    "pl": 1,
+    "es": 1
+  },
+  "items_by_group": {
+    "Major Arcana": 87,
+    "Wands": 42,
+    "Cups": 42,
+    "Swords": 39,
+    "Disks": 45
+  },
+  "members_by_group": {
+    "Major Arcana": 29,
+    "Wands": 14,
+    "Cups": 14,
+    "Swords": 13,
+    "Disks": 15
+  },
+  "records": [
+    {
+      "member": "Richard Feynman",
+      "card": "0 The Fool",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Berkeleyside",
+      "items": [
+        {
+          "headline": "Berkeley is a hotbed for estate sales. Here’s how to find the treasures they hide",
+          "source": "Berkeleyside",
+          "url": "https://www.berkeleyside.org/2026/12/29/berkeley-estate-sales",
+          "why_interesting": "Front-page pick from Richard Feynman’s assigned local paper (Berkeleyside).",
+          "language": "en"
+        },
+        {
+          "headline": "Exceptional-Point-Controlled Mpemba-Like Energy Relaxation in an Open Quantum Battery",
+          "source": "arXiv quant-ph — new submissions",
+          "url": "https://arxiv.org/abs/2612.41459",
+          "why_interesting": "New submission from Richard Feynman’s assigned research feed (arXiv quant-ph — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Particle and nuclear physics: highlights of 2026",
+          "source": "Physics World",
+          "url": "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/",
+          "why_interesting": "From Richard Feynman’s assigned discipline/guild publication (Physics World).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Kary Mullis",
+      "card": "0 The Fool (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Richard Feynman",
+      "primary_source": "NC Newsline",
+      "items": [
+        {
+          "headline": "Despite recent job losses, NC’s clean energy sector remains strong",
+          "source": "NC Newsline",
+          "url": "https://ncnewsline.com/2026/12/29/despite-recent-job-losses-ncs-clean-energy-sector-remains-strong/",
+          "why_interesting": "Front-page pick from Kary Mullis’s assigned local paper (NC Newsline).",
+          "language": "en"
+        },
+        {
+          "headline": "Chemokine (C-C Motif) Ligand 2 Gene Variants and Expression in Blood Serum with Susceptibility to Knee Osteoarthritis.",
+          "source": "PubMed — polymerase chain reaction, newest first",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250065/",
+          "why_interesting": "New submission from Kary Mullis’s assigned research feed (PubMed — polymerase chain reaction, newest first).",
+          "language": "en"
+        },
+        {
+          "headline": "C&EN’s World Chemical Outlook for 2027",
+          "source": "C&EN",
+          "url": "https://cen.acs.org/business/cens-world-chemical-outlook-2027/104/web/2026/12",
+          "why_interesting": "From Kary Mullis’s assigned discipline/guild publication (C&EN).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Benjamin Franklin",
+      "card": "I The Magus",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Billy Penn (Philadelphia)",
+      "items": [
+        {
+          "headline": "Say Fir-well to your Christmas trees with these recycling programs in Philly",
+          "source": "Billy Penn (Philadelphia)",
+          "url": "https://billypenn.com/2026/12/29/philadelphia-christmas-tree-recycling-ecofriendly-compost-goats/",
+          "why_interesting": "Front-page pick from Benjamin Franklin’s assigned local paper (Billy Penn (Philadelphia)).",
+          "language": "en"
+        },
+        {
+          "headline": "The Top 10 Bookselling Stories of 2026",
+          "source": "Publishers Weekly",
+          "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/bookselling/article/102047-the-top-10-bookselling-stories-of-2026.html",
+          "why_interesting": "From Benjamin Franklin’s assigned discipline/guild publication (Publishers Weekly).",
+          "language": "en"
+        },
+        {
+          "headline": "Staff favorites: Peter Hall’s picks for the Capital-Star’s best stories of 2026",
+          "source": "Pennsylvania Capital-Star",
+          "url": "https://penncapital-star.com/media/staff-favorites-peter-halls-picks-for-the-capital-stars-best-stories-of-2026/",
+          "why_interesting": "Picked from Benjamin Franklin’s assigned alternate regional paper (Pennsylvania Capital-Star).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Enheduanna",
+      "card": "II High Priestess",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Rudaw Arabic (رووداو)",
+      "items": [
+        {
+          "headline": "Key Questions for the Middle East in 2027",
+          "source": "Middle East Institute",
+          "url": "https://mei.edu/brief/key-questions-for-the-middle-east-in-2027/",
+          "why_interesting": "From Enheduanna’s assigned discipline/guild publication (Middle East Institute).",
+          "language": "en"
+        },
+        {
+          "headline": "أمنيات أطفال غزة لعام 2027: العودة إلى البيوت ووقف القصف",
+          "source": "Al-Quds (جريدة القدس)",
+          "url": "https://alquds.com/ar/posts/533926",
+          "why_interesting": "Picked from Enheduanna’s assigned alternate regional paper (Al-Quds (جريدة القدس)).",
+          "language": "ar",
+          "headline_en": "Gaza children’s wishes for 2027: returning home and an end to the bombing",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Falquds.com%2Far%2Fposts%2F533926"
+        },
+        {
+          "headline": "انطلاق منتدى التواصل الحكومي لاستعراض إنجازات مؤسسة الغذاء والدواء لعام 2026",
+          "source": "Addustour (الدستور, Jordan)",
+          "url": "https://www.addustour.com/articles/1613521-انطلاق-منتدى-التواصل-الحكومي-لاستعراض-إنجازات-مؤسسة-الغذاء-والدواء-لعام-2026",
+          "why_interesting": "Picked from Enheduanna’s assigned alternate regional paper (Addustour (الدستور, Jordan)).",
+          "language": "ar",
+          "headline_en": "Government Communications Forum opens to review the Food and Drug Administration’s 2026 achievements",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.addustour.com%2Farticles%2F1613521-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%A1-%D9%84%D8%B9%D8%A7%D9%85-2026"
+        }
+      ]
+    },
+    {
+      "member": "Wu Zetian",
+      "card": "III Empress",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Beijing News (新京报)",
+      "items": [
+        {
+          "headline": "看2027｜李稻葵：2027年中国经济有韧性，三个方面激发内需潜力",
+          "source": "Beijing News (新京报)",
+          "url": "https://www.bjnews.com.cn/detail/1798446668129878.html",
+          "why_interesting": "Picked from Wu Zetian’s assigned alternate regional paper (Beijing News (新京报)).",
+          "language": "zh",
+          "headline_en": "Looking to 2027 | Li Daokui: China’s economy is resilient in 2027; three areas to unlock domestic demand",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.bjnews.com.cn%2Fdetail%2F1798446668129878.html"
+        },
+        {
+          "headline": "Hymns of the Republic",
+          "source": "Lapham's Quarterly",
+          "url": "https://www.laphamsquarterly.org/roundtable/hymns-republic",
+          "why_interesting": "From Wu Zetian’s assigned discipline/guild publication (Lapham's Quarterly).",
+          "language": "en"
+        },
+        {
+          "headline": "伊丽莎白雅顿：“两杯奶茶钱”可买全套产品，有关部门：违规宣传，罚款两万｜消费者报告",
+          "source": "Jiemian (界面新闻)",
+          "url": "https://www.jiemian.com/article/9943448.html",
+          "why_interesting": "Picked from Wu Zetian’s assigned alternate regional paper (Jiemian (界面新闻)).",
+          "language": "zh",
+          "headline_en": "Elizabeth Arden: “full set for the price of two milk teas” — regulators fine brand 20,000 yuan for misleading promotion | Consumer Report",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.jiemian.com%2Farticle%2F9943448.html"
+        }
+      ]
+    },
+    {
+      "member": "Chairman Mao",
+      "card": "IV Emperor",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "People's Daily (人民日报)",
+      "items": [
+        {
+          "headline": "Trump Needed a Win, so He Bombed Cuba",
+          "source": "Jacobin",
+          "url": "https://jacobin.com/2026/12/cuba-war-trump-rubio-democrats",
+          "why_interesting": "From Chairman Mao’s assigned discipline/guild publication (Jacobin).",
+          "language": "en"
+        },
+        {
+          "headline": "Highlights of China's 2026 progress in numbers",
+          "source": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/29/WS6b332dece4b03ebf851a4f8a.html",
+          "why_interesting": "Picked from Chairman Mao’s assigned alternate regional paper (China Daily).",
+          "language": "en"
+        },
+        {
+          "headline": "The US Blockade Is Hollowing Out Cuba’s Schools",
+          "source": "Jacobin",
+          "url": "https://jacobin.com/2026/12/cuba-havana-education-us-blockade",
+          "why_interesting": "From Chairman Mao’s assigned discipline/guild publication (Jacobin).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Confucius",
+      "card": "IV The Emperor (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Chairman Mao",
+      "primary_source": "Guangming Daily (光明日报 / 光明网)",
+      "items": [
+        {
+          "headline": "一颗“小豆子”，凭啥硬控年轻人——情绪消费观察",
+          "source": "Guangming Daily (光明日报 / 光明网)",
+          "url": "https://news.gmw.cn/2026-12/29/content_39179442.htm",
+          "why_interesting": "Front-page pick from Confucius’s assigned local paper (Guangming Daily (光明日报 / 光明网)).",
+          "language": "zh",
+          "headline_en": "How a single “little bean” holds young people in its grip — an observation on emotional consumption",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fnews.gmw.cn%2F2026-12%2F29%2Fcontent_39179442.htm"
+        },
+        {
+          "headline": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
+          "source": "Open Culture",
+          "url": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html",
+          "why_interesting": "From Confucius’s assigned discipline/guild publication (Open Culture).",
+          "language": "en"
+        },
+        {
+          "headline": "每个人都是自己的未来丨南方周末2027新年献词",
+          "source": "Southern Weekly (南方周末)",
+          "url": "https://www.infzm.com/contents/347455?source=134",
+          "why_interesting": "Picked from Confucius’s assigned alternate regional paper (Southern Weekly (南方周末)).",
+          "language": "zh",
+          "headline_en": "Everyone is their own future | Southern Weekly 2027 New Year’s Editorial",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.infzm.com%2Fcontents%2F347455%3Fsource%3D134"
+        }
+      ]
+    },
+    {
+      "member": "Augustine of Hippo",
+      "card": "V Hierophant",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "L'Osservatore Romano",
+      "items": [
+        {
+          "headline": "Gli adulti offrano ai giovani modelli affidabili, solidi e stabili",
+          "source": "L'Osservatore Romano",
+          "url": "https://www.osservatoreromano.va/it/news/2026-12/quo-293/gli-adulti-offrano-ai-giovani-modelli-affidabili-solidi-e-stabil0.html",
+          "why_interesting": "Front-page pick from Augustine of Hippo’s assigned local paper (L'Osservatore Romano).",
+          "language": "it",
+          "headline_en": "Adults should offer young people reliable, solid, and steady role models",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.osservatoreromano.va%2Fit%2Fnews%2F2026-12%2Fquo-293%2Fgli-adulti-offrano-ai-giovani-modelli-affidabili-solidi-e-stabil0.html"
+        },
+        {
+          "headline": "Varden: ‘The peculiar grace of Christmas’",
+          "source": "The Pillar",
+          "url": "https://www.pillarcatholic.com/p/varden-the-peculiar-grace-of-christmas",
+          "why_interesting": "From Augustine of Hippo’s assigned discipline/guild publication (The Pillar).",
+          "language": "en"
+        },
+        {
+          "headline": "La manovra è legge, via libera dal Senato: ecco tutte le misure voce per voce",
+          "source": "La Stampa (Turin)",
+          "url": "https://www.lastampa.it/economia/2026/12/29/news/manovra_governo_meloni_timori_tesoro_inflazione-15838334/",
+          "why_interesting": "Picked from Augustine of Hippo’s assigned alternate regional paper (La Stampa (Turin)).",
+          "language": "it",
+          "headline_en": "The budget bill is law, Senate gives final approval: here are all the measures item by item",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lastampa.it%2Feconomia%2F2026%2F12%2F29%2Fnews%2Fmanovra_governo_meloni_timori_tesoro_inflazione-15838334%2F"
+        }
+      ]
+    },
+    {
+      "member": "Abelard & Héloïse",
+      "card": "VI The Lovers (one card, two faces)",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "La Croix",
+      "items": [
+        {
+          "headline": "Frappes américaines sur Cuba",
+          "source": "La Croix",
+          "url": "https://www.la-croix.com/Monde/cuba-actualite-info",
+          "why_interesting": "Front-page pick from Abelard & Héloïse’s assigned local paper (La Croix).",
+          "language": "fr",
+          "headline_en": "US strikes on Cuba",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.la-croix.com%2FMonde%2Fcuba-actualite-info"
+        },
+        {
+          "headline": "Metaphysics and Epistemology",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/metaphysics-and-epistemology",
+          "why_interesting": "New submission from Abelard & Héloïse’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "MAGA Catholics, Pope Leo, Minneapolis: NCR's top 10 most read opinion pieces of 2026",
+          "source": "National Catholic Reporter",
+          "url": "https://www.ncronline.org/news/maga-catholics-pope-leo-minneapolis-ncrs-top-10-most-read-opinion-pieces-2026",
+          "why_interesting": "From Abelard & Héloïse’s assigned discipline/guild publication (National Catholic Reporter).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Curtis LeMay",
+      "card": "VII Chariot",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Stars and Stripes",
+      "items": [
+        {
+          "headline": "Restructured brigades risk entering battle ‘blind and fragile,’ Army assessment warns",
+          "source": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-12-29/army-brigade-transformation-report-23893205.html",
+          "why_interesting": "Front-page pick from Curtis LeMay’s assigned local paper (Stars and Stripes).",
+          "language": "en"
+        },
+        {
+          "headline": "Air Force F-35s Lead Bombing of Cuba Drone Site",
+          "source": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-strikes-cuba-drone-site/",
+          "why_interesting": "From Curtis LeMay’s assigned discipline/guild publication (Air & Space Forces Magazine).",
+          "language": "en"
+        },
+        {
+          "headline": "Ohio appeals court judge blocks Cleveland Browns stadium funding plan",
+          "source": "Ohio Capital Journal",
+          "url": "https://ohiocapitaljournal.com/2026/12/28/ohio-appeals-court-judge-blocks-cleveland-browns-stadium-funding-plan/",
+          "why_interesting": "Picked from Curtis LeMay’s assigned alternate regional paper (Ohio Capital Journal).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Hannah Arendt",
+      "card": "VIII Adjustment",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "taz (Berlin)",
+      "items": [
+        {
+          "headline": "Cem Özdemir als Ministerpräsident Den Treibsand elegant umtänzeln",
+          "source": "taz (Berlin)",
+          "url": "https://taz.de/Cem-Oezdemir-als-Ministerrpraesident/!6240976/",
+          "why_interesting": "Front-page pick from Hannah Arendt’s assigned local paper (taz (Berlin)).",
+          "language": "de",
+          "headline_en": "Cem Özdemir as state premier: dancing gracefully around the quicksand",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Ftaz.de%2FCem-Oezdemir-als-Ministerrpraesident%2F%216240976%2F"
+        },
+        {
+          "headline": "Philosophy of Gender, Race, and Sexuality",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-gender-race-and-sexuality",
+          "why_interesting": "New submission from Hannah Arendt’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Hari Kunzru Intimacy Industrialized Nigerian princes, Yahoo boys, pig butchers: behind the screen of most online scams are laborers stuck on the wrong side of the global economy. January 14, 2027 issue",
+          "source": "The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/2027/01/14/intimacy-industrialized-the-yahoo-boys-barragan/",
+          "why_interesting": "From Hannah Arendt’s assigned discipline/guild publication (The New York Review of Books).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Kurt Gödel",
+      "card": "IX Hermit",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Der Standard (Vienna)",
+      "items": [
+        {
+          "headline": "Trumps Begründung für den Kuba-Angriff erweist sich als löchrig – und sein Handeln als unbeliebt",
+          "source": "Der Standard (Vienna)",
+          "url": "https://www.derstandard.at/story/3000000356236/trumps-begruendung-fuer-den-kuba-angriff-erweist-sich-als-loechrig-und-sein-handeln-als-unbeliebt?ref=rss",
+          "why_interesting": "Front-page pick from Kurt Gödel’s assigned local paper (Der Standard (Vienna)).",
+          "language": "de",
+          "headline_en": "Trump’s justification for the Cuba strike proves full of holes — and his action unpopular",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.derstandard.at%2Fstory%2F3000000356236%2Ftrumps-begruendung-fuer-den-kuba-angriff-erweist-sich-als-loechrig-und-sein-handeln-als-unbeliebt%3Fref%3Drss"
+        },
+        {
+          "headline": "Directed Distance Monoids: Definable Cuts, Quantifier Elimination, and the Strict Order Property",
+          "source": "arXiv math.LO (Logic) — new submissions",
+          "url": "https://arxiv.org/abs/2612.41796",
+          "why_interesting": "New submission from Kurt Gödel’s assigned research feed (arXiv math.LO (Logic) — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "David gegen Goliath? Die militärischen Chancen Kubas gegen die USA",
+          "source": "Der Standard (Vienna)",
+          "url": "https://www.derstandard.at/story/3000000356232/david-gegen-goliath-die-militaerischen-chancen-kubas-gegen-die-usa?ref=rss",
+          "why_interesting": "Front-page pick from Kurt Gödel’s assigned local paper (Der Standard (Vienna)).",
+          "language": "de",
+          "headline_en": "David against Goliath? Cuba’s military chances against the United States",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.derstandard.at%2Fstory%2F3000000356232%2Fdavid-gegen-goliath-die-militaerischen-chancen-kubas-gegen-die-usa%3Fref%3Drss"
+        }
+      ]
+    },
+    {
+      "member": "John von Neumann",
+      "card": "IX The Hermit (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Kurt Gödel",
+      "primary_source": "WELT",
+      "items": [
+        {
+          "headline": "Ein Segensbringer für uns mittelalte, mittelschwere Männer",
+          "source": "WELT",
+          "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b3239f0c4219ced89dc785a/ernesto-colnago-ist-tot-ein-segensbringer-fuer-uns-mittelalte-mittelschwere-maenner.html",
+          "why_interesting": "Front-page pick from John von Neumann’s assigned local paper (WELT).",
+          "language": "de",
+          "headline_en": "A blessing for us middle-aged, middle-weight men",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.welt.de%2Fkultur%2Fstuetzen-der-gesellschaft%2Fplus6b3239f0c4219ced89dc785a%2Fernesto-colnago-ist-tot-ein-segensbringer-fuer-uns-mittelalte-mittelschwere-maenner.html"
+        },
+        {
+          "headline": "Acquisitions and Firm Selection under the Herfindahl-Hirschman Index: Algorithms and Complexity",
+          "source": "arXiv cs.GT — new submissions",
+          "url": "https://arxiv.org/abs/2612.41572",
+          "why_interesting": "New submission from John von Neumann’s assigned research feed (arXiv cs.GT — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+          "why_interesting": "From John von Neumann’s assigned discipline/guild publication (IEEE Spectrum).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Blaise Pascal",
+      "card": "X Fortune",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "actu.fr (Clermont-Ferrand / Auvergne)",
+      "items": [
+        {
+          "headline": "Train Paris - Clermont-Ferrand : le maire Julien Bony annonce \"une bonne nouvelle\" pour les usagers",
+          "source": "actu.fr (Clermont-Ferrand / Auvergne)",
+          "url": "https://actu.fr/auvergne-rhone-alpes/clermont-ferrand_63113/train-paris-clermont-ferrand-le-maire-julien-bony-annonce-une-bonne-nouvelle-pour-les-usagers_65228365.html",
+          "why_interesting": "Front-page pick from Blaise Pascal’s assigned local paper (actu.fr (Clermont-Ferrand / Auvergne)).",
+          "language": "fr",
+          "headline_en": "Paris–Clermont-Ferrand train: Mayor Julien Bony announces “good news” for commuters",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Factu.fr%2Fauvergne-rhone-alpes%2Fclermont-ferrand_63113%2Ftrain-paris-clermont-ferrand-le-maire-julien-bony-annonce-une-bonne-nouvelle-pour-les-usagers_65228365.html"
+        },
+        {
+          "headline": "Adaptive Sampling and Minimax Inference for Quantum Link Fidelity Across Sessions",
+          "source": "arXiv math.ST (Statistics Theory) — new submissions",
+          "url": "https://arxiv.org/abs/2612.41514",
+          "why_interesting": "New submission from Blaise Pascal’s assigned research feed (arXiv math.ST (Statistics Theory) — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Le prodige Lenz Hächler arrache un podium partagé avec Marco Odermatt au super-G de Bormio remporté par Raphael Haaser",
+          "source": "Le Temps (Geneva)",
+          "url": "https://www.letemps.ch/sport/ski-snowboard/le-prodige-lenz-hachler-arrache-un-podium-partage-avec-marco-odermatt-au-super-g-de-bormio-remporte-par-raphael-haaser",
+          "why_interesting": "Picked from Blaise Pascal’s assigned alternate regional paper (Le Temps (Geneva)).",
+          "language": "fr",
+          "headline_en": "Prodigy Lenz Hächler snatches a shared podium with Marco Odermatt in the Bormio super-G won by Raphael Haaser",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.letemps.ch%2Fsport%2Fski-snowboard%2Fle-prodige-lenz-hachler-arrache-un-podium-partage-avec-marco-odermatt-au-super-g-de-bormio-remporte-par-raphael-haaser"
+        }
+      ]
+    },
+    {
+      "member": "Lou Andreas-Salomé",
+      "card": "XI Lust",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "nd.Aktuell (Berlin)",
+      "items": [
+        {
+          "headline": "Im Kino: »The Further Mis-Adventures of Cliff Booth« Der Film als Big Mac",
+          "source": "nd.Aktuell (Berlin)",
+          "url": "https://www.nd-aktuell.de/artikel/1204749.im-kino-the-further-mis-adventures-of-cliff-booth-der-film-als-big-mac.html",
+          "why_interesting": "Front-page pick from Lou Andreas-Salomé’s assigned local paper (nd.Aktuell (Berlin)).",
+          "language": "de",
+          "headline_en": "At the cinema: “The Further Mis-Adventures of Cliff Booth” — film as a Big Mac",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nd-aktuell.de%2Fartikel%2F1204749.im-kino-the-further-mis-adventures-of-cliff-booth-der-film-als-big-mac.html"
+        },
+        {
+          "headline": "Heart-Brain Phase-Amplitude Coupling in Major Depression and Its Association with TMS Response",
+          "source": "medRxiv psychiatry and clinical psychology — latest",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371474v1",
+          "why_interesting": "New submission from Lou Andreas-Salomé’s assigned research feed (medRxiv psychiatry and clinical psychology — latest).",
+          "language": "en"
+        },
+        {
+          "headline": "How Grief Opens Your Heart",
+          "source": "Lion's Roar",
+          "url": "https://www.lionsroar.com/how-grief-opens-your-heart/",
+          "why_interesting": "From Lou Andreas-Salomé’s assigned discipline/guild publication (Lion's Roar).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Ludwig Wittgenstein",
+      "card": "XII The Hanged Man",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Wiener Zeitung",
+      "items": [
+        {
+          "headline": "Was hinter Trumps Angriff auf Kuba steckt",
+          "source": "Wiener Zeitung",
+          "url": "https://www.wienerzeitung.at/a/trumps-angriff-auf-kuba",
+          "why_interesting": "Front-page pick from Ludwig Wittgenstein’s assigned local paper (Wiener Zeitung).",
+          "language": "de",
+          "headline_en": "What lies behind Trump’s attack on Cuba",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wienerzeitung.at%2Fa%2Ftrumps-angriff-auf-kuba"
+        },
+        {
+          "headline": "Social and Political Philosophy",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/social-and-political-philosophy",
+          "why_interesting": "New submission from Ludwig Wittgenstein’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "The Irreverent History of a Christmas Tradition",
+          "source": "JSTOR Daily",
+          "url": "https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/",
+          "why_interesting": "From Ludwig Wittgenstein’s assigned discipline/guild publication (JSTOR Daily).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Friedrich Nietzsche",
+      "card": "XIII Death",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Freie Presse (Chemnitz)",
+      "items": [
+        {
+          "headline": "\"Leser helfen\" – Spendenaktion 2026",
+          "source": "Freie Presse (Chemnitz)",
+          "url": "https://www.freiepresse.de/leserhelfen",
+          "why_interesting": "Front-page pick from Friedrich Nietzsche’s assigned local paper (Freie Presse (Chemnitz)).",
+          "language": "de",
+          "headline_en": "“Readers Help” — 2026 charity drive",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.freiepresse.de%2Fleserhelfen"
+        },
+        {
+          "headline": "Value Theory, Miscellaneous",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/value-theory-miscellaneous",
+          "why_interesting": "New submission from Friedrich Nietzsche’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Quillette’s Most Read—2026",
+          "source": "Quillette",
+          "url": "https://quillette.com/2026/12/26/quillettes-most-read-2026/",
+          "why_interesting": "From Friedrich Nietzsche’s assigned discipline/guild publication (Quillette).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Siddhartha Gautama",
+      "card": "XIII Death (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Friedrich Nietzsche",
+      "primary_source": "The Hindu",
+      "items": [
+        {
+          "headline": "Adivasi vs Vanvasi: Semantic battle over tribal identity and rights",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/a-parliamentary-confrontation-has-exposed-competing-understandings-of-tribal-identity-and-the-political-and-ideological-contest-surrounding-it/article71868166.ece",
+          "why_interesting": "Front-page pick from Siddhartha Gautama’s assigned local paper (The Hindu).",
+          "language": "en"
+        },
+        {
+          "headline": "Bhante Sujato’s 60th Birthday",
+          "source": "Buddhistdoor Global",
+          "url": "https://www.buddhistdoor.net/features/bhante-sujatos-60th-birthday/",
+          "why_interesting": "From Siddhartha Gautama’s assigned discipline/guild publication (Buddhistdoor Global).",
+          "language": "en"
+        },
+        {
+          "headline": "Murder suspect makes first court appearance",
+          "source": "Hartlepool Mail",
+          "url": "https://www.hartlepoolmail.co.uk/news/crime/hartlepool-christmas-day-murder-suspect-philip-quinn-makes-first-court-appearance-9529128",
+          "why_interesting": "Picked from Siddhartha Gautama’s assigned alternate regional paper (Hartlepool Mail).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "G. W. F. Hegel",
+      "card": "XIV Art",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Stuttgarter Zeitung",
+      "items": [
+        {
+          "headline": "Silvester in Stuttgart : Nopper: Verkauf von bestimmten Feuerwerkskörpern bundesweit verbieten",
+          "source": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/silvester-in-stuttgart-nopper-verkauf-von-bestimmten-feuerwerkskoerpern-bundesweit-verbieten-79904144.html",
+          "why_interesting": "Front-page pick from G. W. F. Hegel’s assigned local paper (Stuttgarter Zeitung).",
+          "language": "de",
+          "headline_en": "New Year’s Eve in Stuttgart: Mayor Nopper calls for a nationwide ban on selling certain fireworks",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.stuttgarter-zeitung.de%2Flokales%2Fstuttgart%2Fsilvester-in-stuttgart-nopper-verkauf-von-bestimmten-feuerwerkskoerpern-bundesweit-verbieten-79904144.html"
+        },
+        {
+          "headline": "Science, Logic, and Mathematics",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/science-logic-and-mathematics",
+          "why_interesting": "New submission from G. W. F. Hegel’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Save essay Quantum theory Reality emerges Particles are nature’s smallest constituents, but that doesn’t mean they’re fundamental. So what is the Universe made of? Felix Flicker",
+          "source": "Aeon",
+          "url": "https://aeon.co/essays/why-reality-is-more-than-the-sum-of-its-particles",
+          "why_interesting": "From G. W. F. Hegel’s assigned discipline/guild publication (Aeon).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Aleister Crowley",
+      "card": "XV The Devil",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The Standard (London)",
+      "items": [
+        {
+          "headline": "How Oxford Street will be transformed by more changes in 2027",
+          "source": "The Standard (London)",
+          "url": "https://www.standard.co.uk/news/london/oxford-street-2027-pedestrians-cycling-buses-safety-b1309414.html",
+          "why_interesting": "Front-page pick from Aleister Crowley’s assigned local paper (The Standard (London)).",
+          "language": "en"
+        },
+        {
+          "headline": "The Ultimate Best Books of 2026 List",
+          "source": "Literary Hub",
+          "url": "https://lithub.com/the-ultimate-best-books-of-2026-list/",
+          "why_interesting": "From Aleister Crowley’s assigned discipline/guild publication (Literary Hub).",
+          "language": "en"
+        },
+        {
+          "headline": "YEP - Celebrating 135 years",
+          "source": "Yorkshire Evening Post",
+          "url": "https://www.yorkshireeveningpost.co.uk/topic/yep135",
+          "why_interesting": "Picked from Aleister Crowley’s assigned alternate regional paper (Yorkshire Evening Post).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Werner Von Braun",
+      "card": "XVI The Tower",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Berliner Morgenpost",
+      "items": [
+        {
+          "headline": "Kassen zahlen nicht mehr für Homöopathie: Was Patienten jetzt wissen müssen",
+          "source": "Berliner Morgenpost",
+          "url": "https://www.morgenpost.de/ratgeber-wissen/article405513962/homoeopathie-krankenkassen-globuli-krankenversicherung-gkv-gesetz.html",
+          "why_interesting": "Front-page pick from Werner Von Braun’s assigned local paper (Berliner Morgenpost).",
+          "language": "de",
+          "headline_en": "Health insurers no longer pay for homeopathy: what patients need to know now",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.morgenpost.de%2Fratgeber-wissen%2Farticle405513962%2Fhomoeopathie-krankenkassen-globuli-krankenversicherung-gkv-gesetz.html"
+        },
+        {
+          "headline": "Agency Financial Reports",
+          "source": "NASA Technical Reports Server — latest",
+          "url": "https://www.nasa.gov/organizations/budget-annual-reports/agency-financial-reports/",
+          "why_interesting": "New submission from Werner Von Braun’s assigned research feed (NASA Technical Reports Server — latest).",
+          "language": "en"
+        },
+        {
+          "headline": "NASA rolls out Artemis 3 SLS for fueling tests as schedule pressures grow",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/nasa-rolls-out-artemis-3-sls-for-fueling-tests-as-schedule-pressures-grow/",
+          "why_interesting": "From Werner Von Braun’s assigned discipline/guild publication (SpaceNews).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Ada Lovelace",
+      "card": "XVII The Star",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The Independent",
+      "items": [
+        {
+          "headline": "Three dead and over 1,750 flights canceled as monster storm batters East Coast with 20-foot waves and snow",
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html",
+          "why_interesting": "Front-page pick from Ada Lovelace’s assigned local paper (The Independent).",
+          "language": "en"
+        },
+        {
+          "headline": "A fast, formally verified, and trustworthy Wasm compiler",
+          "source": "arXiv cs.PL — new submissions",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "why_interesting": "New submission from Ada Lovelace’s assigned research feed (arXiv cs.PL — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+          "source": "The Register",
+          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+          "why_interesting": "From Ada Lovelace’s assigned discipline/guild publication (The Register).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Marvin Minsky",
+      "card": "XVII The Star (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Ada Lovelace",
+      "primary_source": "Cambridge Day (Massachusetts)",
+      "items": [
+        {
+          "headline": "Harvard Square plaza reopening delayed",
+          "source": "Cambridge Day (Massachusetts)",
+          "url": "https://www.cambridgeday.com/2026/12/23/harvard-square-plaza-reopening-delayed/",
+          "why_interesting": "Front-page pick from Marvin Minsky’s assigned local paper (Cambridge Day (Massachusetts)).",
+          "language": "en"
+        },
+        {
+          "headline": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+          "source": "arXiv cs.AI — new submissions",
+          "url": "https://arxiv.org/abs/2612.41482",
+          "why_interesting": "New submission from Marvin Minsky’s assigned research feed (arXiv cs.AI — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+          "source": "Hacker News",
+          "url": "https://github.com/constantterm/gln/tree/main",
+          "why_interesting": "From Marvin Minsky’s assigned discipline/guild publication (Hacker News).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Franz Mesmer",
+      "card": "XVIII The Moon",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Badische Zeitung (Freiburg)",
+      "items": [
+        {
+          "headline": "Zuversicht trotz Krisen \"Optimismus kann man sich antrainieren\", sagt dieser Freiburger Psychotherapeut",
+          "source": "Badische Zeitung (Freiburg)",
+          "url": "https://www.badische-zeitung.de/optimismus-kann-man-sich-antrainieren-sagt-dieser-freiburger-psychotherapeut",
+          "why_interesting": "Picked from Franz Mesmer’s assigned alternate regional paper (Badische Zeitung (Freiburg)).",
+          "language": "de",
+          "headline_en": "Confidence despite crises: “Optimism can be trained,” says this Freiburg psychotherapist",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.badische-zeitung.de%2Foptimismus-kann-man-sich-antrainieren-sagt-dieser-freiburger-psychotherapeut"
+        },
+        {
+          "headline": "Associations between early-life infectious illness and growth in a diverse Northern California-based birth cohort",
+          "source": "medRxiv epidemiology — latest",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371391v1",
+          "why_interesting": "New submission from Franz Mesmer’s assigned research feed (medRxiv epidemiology — latest).",
+          "language": "en"
+        },
+        {
+          "headline": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+          "source": "STAT",
+          "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/",
+          "why_interesting": "From Franz Mesmer’s assigned discipline/guild publication (STAT).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Elsa Schiaparelli",
+      "card": "XVIII The Moon (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Franz Mesmer",
+      "primary_source": "Il Giornale",
+      "items": [
+        {
+          "headline": "Sì del Senato. La manovra è legge Cosa cambia per gli italiani",
+          "source": "Il Giornale",
+          "url": "https://www.ilgiornale.it/news/interni/ok-definitivo-del-senato-alla-manovra-approvata-con-107-voti-a-favore-60-i-contrari/",
+          "why_interesting": "Front-page pick from Elsa Schiaparelli’s assigned local paper (Il Giornale).",
+          "language": "it",
+          "headline_en": "Senate says yes; the budget bill is law — what changes for Italians",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilgiornale.it%2Fnews%2Finterni%2Fok-definitivo-del-senato-alla-manovra-approvata-con-107-voti-a-favore-60-i-contrari%2F"
+        },
+        {
+          "headline": "Gucci Responds to Codacons Antitrust Complaint",
+          "source": "WWD",
+          "url": "https://wwd.com/business-news/business-features/gucci-responds-antitrust-complaint-bellettini-video-1239513140/",
+          "why_interesting": "From Elsa Schiaparelli’s assigned discipline/guild publication (WWD).",
+          "language": "en"
+        },
+        {
+          "headline": "Castro largo, la nuova rotta della sinistra",
+          "source": "Il Giornale",
+          "url": "https://www.ilgiornale.it/news/politica-internazionale/castro-largo-la-nuova-rotta-della-sinistra/",
+          "why_interesting": "Front-page pick from Elsa Schiaparelli’s assigned local paper (Il Giornale).",
+          "language": "it",
+          "headline_en": "Castro at large: the Italian left’s new course",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilgiornale.it%2Fnews%2Fpolitica-internazionale%2Fcastro-largo-la-nuova-rotta-della-sinistra%2F"
+        }
+      ]
+    },
+    {
+      "member": "Wolfgang Amadeus Mozart",
+      "card": "XIX The Sun",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Münchner Merkur",
+      "items": [
+        {
+          "headline": "Nach US-Angriff auf Kuba: Aktivisten melden Festnahme von führendem Oppositionellem",
+          "source": "Münchner Merkur",
+          "url": "https://www.merkur.de/politik/trump-greift-kuba-an-aktuelle-lage-nach-us-militaerschlag-94655925.html",
+          "why_interesting": "Front-page pick from Wolfgang Amadeus Mozart’s assigned local paper (Münchner Merkur).",
+          "language": "de",
+          "headline_en": "After US attack on Cuba: activists report arrest of leading opposition figure",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.merkur.de%2Fpolitik%2Ftrump-greift-kuba-an-aktuelle-lage-nach-us-militaerschlag-94655925.html"
+        },
+        {
+          "headline": "An Israeli Arab will lead Vienna Philharmonic on New Year’s Day",
+          "source": "Slipped Disc",
+          "url": "https://slippedisc.com/2026/12/an-israeli-arab-will-lead-vienna-philharmonic-on-new-years-day/",
+          "why_interesting": "From Wolfgang Amadeus Mozart’s assigned discipline/guild publication (Slipped Disc).",
+          "language": "en"
+        },
+        {
+          "headline": "Schwerer Unfall auf B457 bei Lich – Straße aktuell in beide Richtungen gesperrt",
+          "source": "Gießener Allgemeine",
+          "url": "https://www.giessener-allgemeine.de/kreis-giessen/lich-ort848773/schwerer-unfall-auf-b457-bei-lich-strasse-aktuell-in-beide-richtungen-gesperrt-94657968.html",
+          "why_interesting": "Picked from Wolfgang Amadeus Mozart’s assigned alternate regional paper (Gießener Allgemeine).",
+          "language": "de",
+          "headline_en": "Serious crash on the B457 near Lich — road currently closed in both directions",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.giessener-allgemeine.de%2Fkreis-giessen%2Flich-ort848773%2Fschwerer-unfall-auf-b457-bei-lich-strasse-aktuell-in-beide-richtungen-gesperrt-94657968.html"
+        }
+      ]
+    },
+    {
+      "member": "Albert Einstein",
+      "card": "XX The Aeon",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Der Tagesspiegel (Berlin)",
+      "items": [
+        {
+          "headline": "Die Wunde von Crans-Montana : Die Hinterbliebenen fordern Antworten, aber das Dorf will vergessen",
+          "source": "Der Tagesspiegel (Berlin)",
+          "url": "https://www.tagesspiegel.de/gesellschaft/die-wunde-von-crans-montana-die-hinterbliebenen-fordern-antworten-aber-das-dorf-will-vergessen-16457558.html",
+          "why_interesting": "Front-page pick from Albert Einstein’s assigned local paper (Der Tagesspiegel (Berlin)).",
+          "language": "de",
+          "headline_en": "The wound of Crans-Montana: bereaved families demand answers, but the village wants to forget",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tagesspiegel.de%2Fgesellschaft%2Fdie-wunde-von-crans-montana-die-hinterbliebenen-fordern-antworten-aber-das-dorf-will-vergessen-16457558.html"
+        },
+        {
+          "headline": "On the physics of successive gravitational decouplings in general relativity",
+          "source": "arXiv gr-qc — new submissions",
+          "url": "https://arxiv.org/abs/2612.41740",
+          "why_interesting": "New submission from Albert Einstein’s assigned research feed (arXiv gr-qc — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Getting started with science outreach",
+          "source": "Physics Today",
+          "url": "https://physicstoday.aip.org/features/getting-started-with-science-outreach",
+          "why_interesting": "From Albert Einstein’s assigned discipline/guild publication (Physics Today).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Andrey Kolmogorov",
+      "card": "XX The Aeon (Reversed)",
+      "group": "Major Arcana",
+      "reversed": true,
+      "opposite": "Albert Einstein",
+      "primary_source": "Novaya Gazeta Europe",
+      "items": [
+        {
+          "headline": "Сюжеты Россия без цензуры «Я понял, что нельзя стоять в стороне» Петербургский врач Фетисов получил шесть с половиной лет заключения за три репоста о войне Проект «Ветер» 29 декабря",
+          "source": "Novaya Gazeta Europe",
+          "url": "https://novayagazeta.eu/articles/2026/12/29/ia-ponial-chto-nelzia-stoiat-v-storone",
+          "why_interesting": "Front-page pick from Andrey Kolmogorov’s assigned local paper (Novaya Gazeta Europe).",
+          "language": "ru",
+          "headline_en": "“I realized I couldn’t stand aside”: St. Petersburg doctor Fetisov sentenced to six and a half years in prison for three anti-war reposts",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fnovayagazeta.eu%2Farticles%2F2026%2F12%2F29%2Fia-ponial-chto-nelzia-stoiat-v-storone"
+        },
+        {
+          "headline": "Elliptic Ginibre ensembles under half-plane and index constraints",
+          "source": "arXiv math.PR (Probability) — new submissions",
+          "url": "https://arxiv.org/abs/2612.41464",
+          "why_interesting": "New submission from Andrey Kolmogorov’s assigned research feed (arXiv math.PR (Probability) — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
+          "source": "Quanta Magazine — Mathematics",
+          "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
+          "why_interesting": "From Andrey Kolmogorov’s assigned discipline/guild publication (Quanta Magazine — Mathematics).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Aristotle",
+      "card": "XXI The Universe",
+      "group": "Major Arcana",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "eKathimerini",
+      "items": [
+        {
+          "headline": "Government unveils measures to enforce social media ban for under-15s",
+          "source": "eKathimerini",
+          "url": "https://www.ekathimerini.com/society/1325767/government-unveils-measures-to-enforce-social-media-ban-for-under-15s/",
+          "why_interesting": "Front-page pick from Aristotle’s assigned local paper (eKathimerini).",
+          "language": "en"
+        },
+        {
+          "headline": "Logic and Philosophy of Logic",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/logic-and-philosophy-of-logic",
+          "why_interesting": "New submission from Aristotle’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Commercial opportunities",
+          "source": "Prospect",
+          "url": "https://www.prospectmagazine.co.uk/work-with-us",
+          "why_interesting": "From Aristotle’s assigned discipline/guild publication (Prospect).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Muhammad",
+      "card": "Ace of Wands",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Asharq Al-Awsat (الشرق الأوسط)",
+      "items": [
+        {
+          "headline": "السعودية تؤكد مواصلة الدفاع بكل حزم عن أمنها ومواطنيها والمقيمين على أرضها",
+          "source": "Asharq Al-Awsat (الشرق الأوسط)",
+          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5358071-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A8%D9%83%D9%84-%D8%AD%D8%B2%D9%85-%D8%B9%D9%86-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D9%88%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%87%D8%A7-%D9%88%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85%D9%8A%D9%86-%D8%B9%D9%84%D9%89",
+          "why_interesting": "Front-page pick from Muhammad’s assigned local paper (Asharq Al-Awsat (الشرق الأوسط)).",
+          "language": "ar",
+          "headline_en": "Saudi Arabia affirms it will continue firmly defending its security, its citizens, and residents on its soil",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Faawsat.com%2F%25D8%25A7%25D9%2584%25D8%25B9%25D8%25A7%25D9%2584%25D9%2585-%25D8%25A7%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%2F%25D8%25A7%25D9%2584%25D8%25AE%25D9%2584%25D9%258A%25D8%25AC%2F5358071-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25AA%25D8%25A4%25D9%2583%25D8%25AF-%25D9%2585%25D9%2588%25D8%25A7%25D8%25B5%25D9%2584%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2581%25D8%25A7%25D8%25B9-%25D8%25A8%25D9%2583%25D9%2584-%25D8%25AD%25D8%25B2%25D9%2585-%25D8%25B9%25D9%2586-%25D8%25A3%25D9%2585%25D9%2586%25D9%2587%25D8%25A7-%25D9%2588%25D9%2585%25D9%2588%25D8%25A7%25D8%25B7%25D9%2586%25D9%258A%25D9%2587%25D8%25A7-%25D9%2588%25D8%25A7%25D9%2584%25D9%2585%25D9%2582%25D9%258A%25D9%2585%25D9%258A%25D9%2586-%25D8%25B9%25D9%2584%25D9%2589"
+        },
+        {
+          "headline": "Trump invokes Iran, drone threats to explain US attack on Cuba",
+          "source": "Al-Monitor",
+          "url": "https://www.al-monitor.com/index%2Ephp/originals/2026/12/trump-invokes-iran-drone-threats-explain-us-attack-cuba",
+          "why_interesting": "From Muhammad’s assigned discipline/guild publication (Al-Monitor).",
+          "language": "en"
+        },
+        {
+          "headline": "تقرير: «حزب الله» استغل فوضى سقوط الأسد لإعادة بناء قدراته العسكرية",
+          "source": "Asharq Al-Awsat (الشرق الأوسط)",
+          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5358035-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84-%D9%81%D9%88%D8%B6%D9%89-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%86%D8%A7%D8%A1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%87",
+          "why_interesting": "Front-page pick from Muhammad’s assigned local paper (Asharq Al-Awsat (الشرق الأوسط)).",
+          "language": "ar",
+          "headline_en": "Report: Hezbollah exploited the chaos of Assad’s fall to rebuild its military capabilities",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Faawsat.com%2F%25D8%25A7%25D9%2584%25D8%25B9%25D8%25A7%25D9%2584%25D9%2585-%25D8%25A7%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%2F%25D8%25A7%25D9%2584%25D9%2585%25D8%25B4%25D8%25B1%25D9%2582-%25D8%25A7%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%2F5358035-%25D8%25AA%25D9%2582%25D8%25B1%25D9%258A%25D8%25B1-%25D8%25AD%25D8%25B2%25D8%25A8-%25D8%25A7%25D9%2584%25D9%2584%25D9%2587-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25BA%25D9%2584-%25D9%2581%25D9%2588%25D8%25B6%25D9%2589-%25D8%25B3%25D9%2582%25D9%2588%25D8%25B7-%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B3%25D8%25AF-%25D9%2584%25D8%25A5%25D8%25B9%25D8%25A7%25D8%25AF%25D8%25A9-%25D8%25A8%25D9%2586%25D8%25A7%25D8%25A1-%25D9%2582%25D8%25AF%25D8%25B1%25D8%25A7%25D8%25AA%25D9%2587"
+        }
+      ]
+    },
+    {
+      "member": "Leon Trotsky",
+      "card": "2 of Wands · Dominion",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Meduza",
+      "items": [
+        {
+          "headline": "Бывший замминистра обороны Тимур Иванов получил новый приговор — за взятки. Его срок в колонии увеличили до 13,5 лет",
+          "source": "Meduza",
+          "url": "https://meduza.io/news/2026/12/29/byvshiy-zamministra-oborony-timur-ivanov-poluchil-novyy-prigovor-za-vzyatki-egosrok-v-kolonii-uvelichili-do-13-5-let",
+          "why_interesting": "Front-page pick from Leon Trotsky’s assigned local paper (Meduza).",
+          "language": "ru",
+          "headline_en": "Former deputy defense minister Timur Ivanov receives a new sentence for bribery, extending his prison term to 13.5 years",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fmeduza.io%2Fnews%2F2026%2F12%2F29%2Fbyvshiy-zamministra-oborony-timur-ivanov-poluchil-novyy-prigovor-za-vzyatki-egosrok-v-kolonii-uvelichili-do-13-5-let"
+        },
+        {
+          "headline": "Разбился пассажирский самолет с украинским пилотом и экипажем на борту",
+          "source": "Moskovsky Komsomolets",
+          "url": "https://www.mk.ru/incident/2026/12/29/razbilsya-passazhirskiy-samolet-s-ukrainskim-pilotom-i-ekipazhem-na-bortu.html",
+          "why_interesting": "Picked from Leon Trotsky’s assigned alternate regional paper (Moskovsky Komsomolets).",
+          "language": "ru",
+          "headline_en": "Passenger plane with Ukrainian pilot and crew on board crashes",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mk.ru%2Fincident%2F2026%2F12%2F29%2Frazbilsya-passazhirskiy-samolet-s-ukrainskim-pilotom-i-ekipazhem-na-bortu.html"
+        },
+        {
+          "headline": "В Армении российские военные попытались задержать контрактника, сбежавшего из РФ",
+          "source": "Meduza",
+          "url": "https://meduza.io/news/2026/12/29/v-armenii-rossiyskie-voennye-popytalis-zaderzhat-kontraktnika-sbezhavshego-so-sluzhby-v-rf",
+          "why_interesting": "Front-page pick from Leon Trotsky’s assigned local paper (Meduza).",
+          "language": "ru",
+          "headline_en": "Russian military personnel in Armenia tried to detain a contract soldier who fled Russia",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fmeduza.io%2Fnews%2F2026%2F12%2F29%2Fv-armenii-rossiyskie-voennye-popytalis-zaderzhat-kontraktnika-sbezhavshego-so-sluzhby-v-rf"
+        }
+      ]
+    },
+    {
+      "member": "Immanuel Kant",
+      "card": "3 of Wands · Virtue",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "WAZ (Essen)",
+      "items": [
+        {
+          "headline": "„La Scala“: Deshalb steht Buers königsblauer Italiener vor einem Neustart",
+          "source": "WAZ (Essen)",
+          "url": "https://www.waz.de/lokales/gelsenkirchen/article414043286/la-scala-deshalb-steht-buers-koenigsblauer-italiener-vor-einem-neustart.html",
+          "why_interesting": "Front-page pick from Immanuel Kant’s assigned local paper (WAZ (Essen)).",
+          "language": "de",
+          "headline_en": "“La Scala”: why Buer’s royal-blue Italian restaurant is preparing for a fresh start",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.waz.de%2Flokales%2Fgelsenkirchen%2Farticle414043286%2Fla-scala-deshalb-steht-buers-koenigsblauer-italiener-vor-einem-neustart.html"
+        },
+        {
+          "headline": "Philosophy of Cognitive Science",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-cognitive-science",
+          "why_interesting": "New submission from Immanuel Kant’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "The 2027 In-and-Out List",
+          "source": "Inside Higher Ed",
+          "url": "https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition",
+          "why_interesting": "From Immanuel Kant’s assigned discipline/guild publication (Inside Higher Ed).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "David Hume",
+      "card": "3 of Wands · Virtue (Reversed)",
+      "group": "Wands",
+      "reversed": true,
+      "opposite": "Immanuel Kant",
+      "primary_source": "The Scotsman",
+      "items": [
+        {
+          "headline": "Why 2027 could be a year of upheaval and uncertainty in Holyrood",
+          "source": "The Scotsman",
+          "url": "https://www.scotsman.com/news/politics/why-2027-could-be-a-year-of-upheaval-and-uncertainty-in-holyrood-9508059",
+          "why_interesting": "Front-page pick from David Hume’s assigned local paper (The Scotsman).",
+          "language": "en"
+        },
+        {
+          "headline": "Philosophy of Computing and Information",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-computing-and-information",
+          "why_interesting": "New submission from David Hume’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Sheffield Wednesday latest",
+          "source": "The Star (Sheffield)",
+          "url": "https://www.thestar.co.uk/sport/football/sheffield-wednesday",
+          "why_interesting": "Picked from David Hume’s assigned alternate regional paper (The Star (Sheffield)).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Gottfried Wilhelm Leibniz",
+      "card": "4 of Wands · Completion",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Kölner Stadt-Anzeiger",
+      "items": [
+        {
+          "headline": "Update Hauseinsturz in Leverkusen",
+          "source": "Kölner Stadt-Anzeiger",
+          "url": "https://www.ksta.de/region/leverkusen/stadt-leverkusen/leverkusen-mann-rennt-vor-explosion-nach-unten-1449314",
+          "why_interesting": "Front-page pick from Gottfried Wilhelm Leibniz’s assigned local paper (Kölner Stadt-Anzeiger).",
+          "language": "de",
+          "headline_en": "Update: building collapse in Leverkusen",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ksta.de%2Fregion%2Fleverkusen%2Fstadt-leverkusen%2Fleverkusen-mann-rennt-vor-explosion-nach-unten-1449314"
+        },
+        {
+          "headline": "Were We Ever Meant to Do Mathematics? An evolutionary perspective",
+          "source": "arXiv math.HO (History and Overview) — new submissions",
+          "url": "https://arxiv.org/abs/2612.41947",
+          "why_interesting": "New submission from Gottfried Wilhelm Leibniz’s assigned research feed (arXiv math.HO (History and Overview) — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Cycles of the digit-reversal map $f(a) = \\lfloor a/2 \\rfloor + \\lfloor R(a)/2 \\rfloor$: Is the set of impossible cycle lengths finite?",
+          "source": "MathOverflow",
+          "url": "https://mathoverflow.net/questions/521056/cycles-of-the-digit-reversal-map-fa-lfloor-a-2-rfloor-lfloor-ra-2-r",
+          "why_interesting": "From Gottfried Wilhelm Leibniz’s assigned discipline/guild publication (MathOverflow).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Niccolò Machiavelli",
+      "card": "5 of Wands · Strife",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Il Post",
+      "items": [
+        {
+          "headline": "Come siamo arrivati fin qui, tra Stati Uniti e Cuba",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/28/storia-crisi-stati-uniti-cuba/?homepagePosition=0.1&referrerPost=3768256",
+          "why_interesting": "Front-page pick from Niccolò Machiavelli’s assigned local paper (Il Post).",
+          "language": "it",
+          "headline_en": "How we got here, between the United States and Cuba",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilpost.it%2F2026%2F12%2F28%2Fstoria-crisi-stati-uniti-cuba%2F%3FhomepagePosition%3D0.1%26referrerPost%3D3768256"
+        },
+        {
+          "headline": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+          "source": "The Conversation US",
+          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
+          "why_interesting": "From Niccolò Machiavelli’s assigned discipline/guild publication (The Conversation US).",
+          "language": "en"
+        },
+        {
+          "headline": "FOTO | L'attacco Usa a Cuba, i danni a L'Avana e le reazioni",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html",
+          "why_interesting": "Picked from Niccolò Machiavelli’s assigned alternate regional paper (ANSA).",
+          "language": "it",
+          "headline_en": "Photos | The US attack on Cuba, damage in Havana and reactions",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ansa.it%2Fsito%2Fphotogallery%2Fprimopiano%2F2026%2F12%2F28%2Flattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html"
+        }
+      ]
+    },
+    {
+      "member": "Marcus Tullius Cicero",
+      "card": "5 of Wands · Strife (Reversed)",
+      "group": "Wands",
+      "reversed": true,
+      "opposite": "Niccolò Machiavelli",
+      "primary_source": "Il Messaggero (Rome)",
+      "items": [
+        {
+          "headline": "Manovra, via libera del Senato: tutte le misure Pensioni, Irpef, bollo auto, conti correnti: le novità Il testo è legge L'opposizione “Ultima della destra”",
+          "source": "Il Messaggero (Rome)",
+          "url": "https://www.ilmessaggero.it/economia/schede/manovra_2027_cosa_cambia_pensioni_irpef_bollo_auto_conti_correnti_misure-9976587.html",
+          "why_interesting": "Front-page pick from Marcus Tullius Cicero’s assigned local paper (Il Messaggero (Rome)).",
+          "language": "it",
+          "headline_en": "Budget bill clears the Senate: pensions, income tax, car tax, and bank accounts — all the changes now law",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilmessaggero.it%2Feconomia%2Fschede%2Fmanovra_2027_cosa_cambia_pensioni_irpef_bollo_auto_conti_correnti_misure-9976587.html"
+        },
+        {
+          "headline": "A Vibrant Patchwork of U.S. History",
+          "source": "Smithsonian magazine — History",
+          "url": "https://www.smithsonianmag.com/blogs/impact/2026/12/18/a-vibrant-patchwork-of-us-history/",
+          "why_interesting": "From Marcus Tullius Cicero’s assigned discipline/guild publication (Smithsonian magazine — History).",
+          "language": "en"
+        },
+        {
+          "headline": "Cuba, la linea di Londra: «Non sosteniamo l’attacco di Trump». L’ambasciata Usa sull’isola innalza l’allerta per i cittadini. Oggi si riunisce l’Onu – La diretta",
+          "source": "Open",
+          "url": "https://www.open.online/2026/12/29/cuba-attacco-usa-ultime-notizie-29-dicembre/",
+          "why_interesting": "Picked from Marcus Tullius Cicero’s assigned alternate regional paper (Open).",
+          "language": "it",
+          "headline_en": "Cuba, London’s line: “We do not support Trump’s attack.” US embassy raises alert for citizens; UN meets today — live",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.open.online%2F2026%2F12%2F29%2Fcuba-attacco-usa-ultime-notizie-29-dicembre%2F"
+        }
+      ]
+    },
+    {
+      "member": "Martin Luther King Jr.",
+      "card": "6 of Wands · Victory",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Capital B Atlanta",
+      "items": [
+        {
+          "headline": "Campus Protests, an Eviction Crisis, and a Viral Dessert: Top 10 Atlanta Stories of 2026",
+          "source": "Capital B Atlanta",
+          "url": "https://atlanta.capitalbnews.org/atlanta-top-stories-2026/",
+          "why_interesting": "Front-page pick from Martin Luther King Jr.’s assigned local paper (Capital B Atlanta).",
+          "language": "en"
+        },
+        {
+          "headline": "The Supreme Court’s “Let Them Eat Cake” Moment",
+          "source": "The Nation",
+          "url": "https://www.thenation.com/article/politics/supreme-court-let-them-eat-cake/",
+          "why_interesting": "From Martin Luther King Jr.’s assigned discipline/guild publication (The Nation).",
+          "language": "en"
+        },
+        {
+          "headline": "The saddest Atlanta restaurant and bar closures of 2026",
+          "source": "Rough Draft Atlanta",
+          "url": "https://roughdraftatlanta.com/2026/12/28/atlanta-restaurant-closures-2026/",
+          "why_interesting": "Picked from Martin Luther King Jr.’s assigned alternate regional paper (Rough Draft Atlanta).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Lyndon B. Johnson",
+      "card": "6 of Wands · Victory (Reversed)",
+      "group": "Wands",
+      "reversed": true,
+      "opposite": "Martin Luther King Jr.",
+      "primary_source": "The Texas Tribune",
+      "items": [
+        {
+          "headline": "Conservation groups ask Texas to open bidding on Boca Chica State Park as SpaceX seeks to buy it",
+          "source": "The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/28/texas-boca-chica-state-park-spacex-conservation-groups-bid/",
+          "why_interesting": "Front-page pick from Lyndon B. Johnson’s assigned local paper (The Texas Tribune).",
+          "language": "en"
+        },
+        {
+          "headline": "This is the End and a New Beginning",
+          "source": "Calculated Risk",
+          "url": "https://www.calculatedriskblog.com/2026/01/this-is-end-and-new-beginning.html",
+          "why_interesting": "From Lyndon B. Johnson’s assigned discipline/guild publication (Calculated Risk).",
+          "language": "en"
+        },
+        {
+          "headline": "After a historic year for Texas and the Tribune, we’re grateful for your support",
+          "source": "The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/28/texas-tribune-end-of-year-letter/",
+          "why_interesting": "Front-page pick from Lyndon B. Johnson’s assigned local paper (The Texas Tribune).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Horatio Nelson",
+      "card": "7 of Wands · Valour",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The News (Portsmouth)",
+      "items": [
+        {
+          "headline": "Major road into the city will be closed for emergency repairs",
+          "source": "The News (Portsmouth)",
+          "url": "https://www.portsmouth.co.uk/news/traffic-and-travel/motorists-warned-to-expect-delays-thanks-to-emergency-repair-works-9530553",
+          "why_interesting": "Front-page pick from Horatio Nelson’s assigned local paper (The News (Portsmouth)).",
+          "language": "en"
+        },
+        {
+          "headline": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+          "source": "Navy Times",
+          "url": "https://www.navytimes.com/news/your-navy/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+          "why_interesting": "From Horatio Nelson’s assigned discipline/guild publication (Navy Times).",
+          "language": "en"
+        },
+        {
+          "headline": "Boxing club announces closure after coach charged with sexual offence",
+          "source": "The News (Portsmouth)",
+          "url": "https://www.portsmouth.co.uk/news/people/boxing-academy-announces-closure-coach-charged-child-sexual-offence-9529989",
+          "why_interesting": "Front-page pick from Horatio Nelson’s assigned local paper (The News (Portsmouth)).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Henry Morton Stanley",
+      "card": "9 of Wands · Strength",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Nation.Cymru",
+      "items": [
+        {
+          "headline": "BBC faces Welsh language probe over £500m cuts programme",
+          "source": "Nation.Cymru",
+          "url": "https://nation.cymru/news/bbc-faces-welsh-language-probe-over-ps500m-cuts-programme",
+          "why_interesting": "Front-page pick from Henry Morton Stanley’s assigned local paper (Nation.Cymru).",
+          "language": "en"
+        },
+        {
+          "headline": "Man dies in west Belfast house fire",
+          "source": "Belfast News Letter",
+          "url": "https://www.newsletter.co.uk/news/man-dies-in-second-fatal-west-belfast-house-fire-in-less-than-a-week-9530087",
+          "why_interesting": "Picked from Henry Morton Stanley’s assigned alternate regional paper (Belfast News Letter).",
+          "language": "en"
+        },
+        {
+          "headline": "More than 100,000 Welsh voters could be denied a say in May's council elections",
+          "source": "Nation.Cymru",
+          "url": "https://nation.cymru/news/more-than-100000-welsh-voters-could-be-denied-a-say-in-mays-council-elections",
+          "why_interesting": "Front-page pick from Henry Morton Stanley’s assigned local paper (Nation.Cymru).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Karl Marx",
+      "card": "10 of Wands · Oppression",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Frankfurter Rundschau",
+      "items": [
+        {
+          "headline": "„Wir sind mehr“ – immer noch?",
+          "source": "Frankfurter Rundschau",
+          "url": "https://www.fr.de/panorama/afd-erfolge-und-brandmauer-diskussion-eine-schweigende-mehrheit-zu-still-zr-94657763.html",
+          "why_interesting": "Front-page pick from Karl Marx’s assigned local paper (Frankfurter Rundschau).",
+          "language": "de",
+          "headline_en": "“We are more” — still true?",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fr.de%2Fpanorama%2Fafd-erfolge-und-brandmauer-diskussion-eine-schweigende-mehrheit-zu-still-zr-94657763.html"
+        },
+        {
+          "headline": "The Classification of Electoral College Flips and an Impossibility Theorem",
+          "source": "arXiv econ.TH — new submissions",
+          "url": "https://arxiv.org/abs/2612.41703",
+          "why_interesting": "New submission from Karl Marx’s assigned research feed (arXiv econ.TH — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "The Myth of the Gig Economy",
+          "source": "Dissent",
+          "url": "https://dissentmagazine.org/article/gig-economy-franchise-economy-disposable-workers-book-review/",
+          "why_interesting": "From Karl Marx’s assigned discipline/guild publication (Dissent).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Christina of Sweden",
+      "card": "Queen of Wands",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Aftonbladet",
+      "items": [
+        {
+          "headline": "Återkallar bönor",
+          "source": "Aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1516602",
+          "why_interesting": "Front-page pick from Christina of Sweden’s assigned local paper (Aftonbladet).",
+          "language": "sv",
+          "headline_en": "Beans recalled",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.aftonbladet.se%2Fnyheter%2Fa%2FRr77qd%2Faftonbladet-direkt%3FpinnedEntry%3D1516602"
+        },
+        {
+          "headline": "These 27 movies changed the world. How many have you watched?",
+          "source": "HistoryExtra",
+          "url": "https://www.historyextra.com/membership/these-27-movies-changed-the-world-how-many-have-you-watched/",
+          "why_interesting": "From Christina of Sweden’s assigned discipline/guild publication (HistoryExtra).",
+          "language": "en"
+        },
+        {
+          "headline": "Passagerarplan kraschar i eld",
+          "source": "Expressen",
+          "url": "https://www.expressen.se/tv/nyheter/varlden/passagerarplan-kraschar-i-eld/",
+          "why_interesting": "Picked from Christina of Sweden’s assigned alternate regional paper (Expressen).",
+          "language": "sv",
+          "headline_en": "Passenger plane crashes in flames",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.expressen.se%2Ftv%2Fnyheter%2Fvarlden%2Fpassagerarplan-kraschar-i-eld%2F"
+        }
+      ]
+    },
+    {
+      "member": "Andrew Jackson",
+      "card": "Knight of Wands",
+      "group": "Wands",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Tennessee Lookout",
+      "items": [
+        {
+          "headline": "Where have the whip-poor-wills gone?",
+          "source": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/29/where-have-the-whip-poor-wills-gone/",
+          "why_interesting": "Front-page pick from Andrew Jackson’s assigned local paper (Tennessee Lookout).",
+          "language": "en"
+        },
+        {
+          "headline": "Unbuilding the Chicken of Tomorrow",
+          "source": "Virginia Quarterly Review",
+          "url": "https://www.vqronline.org/fall-2026/reporting/unbuilding-chicken-tomorrow",
+          "why_interesting": "From Andrew Jackson’s assigned discipline/guild publication (Virginia Quarterly Review).",
+          "language": "en"
+        },
+        {
+          "headline": "The Scene's Favorite Photos of 2026",
+          "source": "Nashville Scene",
+          "url": "https://www.nashvillescene.com/news/pithinthewind/nashville-scene-best-photographs-2026/article_52bdf32f-bc9b-4b2d-9106-136749d1230b.html",
+          "why_interesting": "Picked from Andrew Jackson’s assigned alternate regional paper (Nashville Scene).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Hildegard of Bingen",
+      "card": "Ace of Cups",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Frankfurter Neue Presse",
+      "items": [
+        {
+          "headline": "Drei Todesfälle in Frankfurt: Experte sieht anhaltende Gefahr durch Flughafen-Malaria",
+          "source": "Frankfurter Neue Presse",
+          "url": "https://www.fnp.de/frankfurt/flughafen-malaria-in-frankfurt-experte-warnt-vor-gefahr-2027-94657680.html",
+          "why_interesting": "Front-page pick from Hildegard of Bingen’s assigned local paper (Frankfurter Neue Presse).",
+          "language": "de",
+          "headline_en": "Three deaths in Frankfurt: expert sees continuing danger from airport malaria",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fnp.de%2Ffrankfurt%2Fflughafen-malaria-in-frankfurt-experte-warnt-vor-gefahr-2027-94657680.html"
+        },
+        {
+          "headline": "Italian priest to leave parish after alleged €130,000 extortion",
+          "source": "Crux",
+          "url": "https://cruxnow.com/church-in-europe/2026/12/italian-priest-to-leave-parish-after-alleged-e130000-extortion/",
+          "why_interesting": "From Hildegard of Bingen’s assigned discipline/guild publication (Crux).",
+          "language": "en"
+        },
+        {
+          "headline": "Kasseler Innenstadt: Herausforderung als Chance und Galeria wieder in Not",
+          "source": "HNA (Kassel)",
+          "url": "https://www.hna.de/kassel/kasseler-innenstadt-herausforderung-als-chance-und-galeria-wieder-in-not-94656571.html",
+          "why_interesting": "Picked from Hildegard of Bingen’s assigned alternate regional paper (HNA (Kassel)).",
+          "language": "de",
+          "headline_en": "Kassel city center: challenge as opportunity, and Galeria in trouble again",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.hna.de%2Fkassel%2Fkasseler-innenstadt-herausforderung-als-chance-und-galeria-wieder-in-not-94656571.html"
+        }
+      ]
+    },
+    {
+      "member": "Plato",
+      "card": "2 of Cups · Love",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "To Vima (Το Βήμα)",
+      "items": [
+        {
+          "headline": "Τείχος προστασίας από τον ΔΣΑ στη δίκη των υποκλοπών - «Καρφιά» για παρεμβάσεις",
+          "source": "To Vima (Το Βήμα)",
+          "url": "https://www.tovima.gr/2026/12/29/dikaiosyni/dsa-gia-ypoklopes-aneksitilo-pligma-sto-kratos-dikaiou-oxi-se-paremvaseis/",
+          "why_interesting": "Front-page pick from Plato’s assigned local paper (To Vima (Το Βήμα)).",
+          "language": "el",
+          "headline_en": "Athens Bar Association raises a shield in the wiretapping trial — barbs over interference",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tovima.gr%2F2026%2F12%2F29%2Fdikaiosyni%2Fdsa-gia-ypoklopes-aneksitilo-pligma-sto-kratos-dikaiou-oxi-se-paremvaseis%2F"
+        },
+        {
+          "headline": "Philosophy of Mathematics",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-mathematics",
+          "why_interesting": "New submission from Plato’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+          "source": "The Conversation",
+          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+          "why_interesting": "From Plato’s assigned discipline/guild publication (The Conversation).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "William Shakespeare",
+      "card": "3 of Cups · Abundance",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The i Paper",
+      "items": [
+        {
+          "headline": "Farage tops £1.6m list of MPs’ freebies – and Badenoch gifted £850 ‘hat consultation’",
+          "source": "The i Paper",
+          "url": "https://inews.co.uk/news/mps-freebies-gifts-trips-4930156",
+          "why_interesting": "Front-page pick from William Shakespeare’s assigned local paper (The i Paper).",
+          "language": "en"
+        },
+        {
+          "headline": "Choose Your Drama School",
+          "source": "The Stage",
+          "url": "https://www.thestage.co.uk/choose-your-drama-school",
+          "why_interesting": "From William Shakespeare’s assigned discipline/guild publication (The Stage).",
+          "language": "en"
+        },
+        {
+          "headline": "Police update on Xmas Day golf course body find as police confirm age",
+          "source": "Blackpool Gazette",
+          "url": "https://www.blackpoolgazette.co.uk/news/major-police-update-on-body-found-on-golf-course-on-xmas-day-as-police-confirm-age-9529784",
+          "why_interesting": "Picked from William Shakespeare’s assigned alternate regional paper (Blackpool Gazette).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Murasaki Shikibu",
+      "card": "4 of Cups · Luxury",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Mainichi Shimbun (毎日新聞)",
+      "items": [
+        {
+          "headline": "The Kọ́lá Haastrup Party",
+          "source": "Granta",
+          "url": "https://granta.com/the-kola-haastrup-party/",
+          "why_interesting": "From Murasaki Shikibu’s assigned discipline/guild publication (Granta).",
+          "language": "en"
+        },
+        {
+          "headline": "「輪島朝市」に新たな建物、津波被害地域もドローンで 能登地震3年",
+          "source": "The Asahi Shimbun (朝日新聞)",
+          "url": "https://www.asahi.com/articles/ASVDV2DBHVDVPQIP03NM.html?iref=comtop_ThemeRightS_01",
+          "why_interesting": "Picked from Murasaki Shikibu’s assigned alternate regional paper (The Asahi Shimbun (朝日新聞)).",
+          "language": "ja",
+          "headline_en": "New building rises at Wajima Morning Market, drones aid tsunami-hit areas — three years after the Noto earthquake",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.asahi.com%2Farticles%2FASVDV2DBHVDVPQIP03NM.html%3Firef%3Dcomtop_ThemeRightS_01"
+        },
+        {
+          "headline": "Aストーリーズ 部活の絶望 12月14日から全5回",
+          "source": "The Asahi Shimbun (朝日新聞)",
+          "url": "https://www.asahi.com/rensai/list.html?id=3468&iref=comtop_Astories",
+          "why_interesting": "Picked from Murasaki Shikibu’s assigned alternate regional paper (The Asahi Shimbun (朝日新聞)).",
+          "language": "ja",
+          "headline_en": "A-Stories: The Despair of School Clubs — five-part series starting December 14",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.asahi.com%2Frensai%2Flist.html%3Fid%3D3468%26iref%3Dcomtop_Astories"
+        }
+      ]
+    },
+    {
+      "member": "Dante Alighieri",
+      "card": "5 of Cups · Disappointment",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "La Nazione (Florence)",
+      "items": [
+        {
+          "headline": "Sfida fra ‘4 Ristoranti’, ma Borghese alla fine premia l’osteria ‘La Sosta del Buttero’",
+          "source": "La Nazione (Florence)",
+          "url": "https://www.lanazione.it/grosseto/cronaca/4-ristoranti-borghese-castiglione-rfq1imgo",
+          "why_interesting": "Front-page pick from Dante Alighieri’s assigned local paper (La Nazione (Florence)).",
+          "language": "it",
+          "headline_en": "Showdown on “4 Ristoranti,” but Borghese awards the prize to the osteria “La Sosta del Buttero”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lanazione.it%2Fgrosseto%2Fcronaca%2F4-ristoranti-borghese-castiglione-rfq1imgo"
+        },
+        {
+          "headline": "Hope Krill by Tristan Hirsch",
+          "source": "Los Angeles Review of Books",
+          "url": "https://lareviewofbooks.org/artist/hope-krill-by-tristan-hirsch/",
+          "why_interesting": "From Dante Alighieri’s assigned discipline/guild publication (Los Angeles Review of Books).",
+          "language": "en"
+        },
+        {
+          "headline": "Soldi spariti, licenziato il postino: il giudice non lo reintegra ma riconosce 2 mensilità. “Rapporto di fiducia compromesso”",
+          "source": "Il Resto del Carlino (Ravenna / Bologna)",
+          "url": "https://www.ilrestodelcarlino.it/pesaro/cronaca/soldi-spariti-licenziamento-postino-h5nz0088",
+          "why_interesting": "Picked from Dante Alighieri’s assigned alternate regional paper (Il Resto del Carlino (Ravenna / Bologna)).",
+          "language": "it",
+          "headline_en": "Money vanished, postman fired: judge refuses reinstatement but awards two months’ pay — “bond of trust broken”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilrestodelcarlino.it%2Fpesaro%2Fcronaca%2Fsoldi-spariti-licenziamento-postino-h5nz0088"
+        }
+      ]
+    },
+    {
+      "member": "Epicurus",
+      "card": "6 of Cups · Pleasure",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "LiFO (Athens)",
+      "items": [
+        {
+          "headline": "Βιβλίο Τα σημαντικότερα βιβλία του 2026",
+          "source": "LiFO (Athens)",
+          "url": "https://www.lifo.gr/culture/vivlio/ta-simantikotera-biblia-toy-2026",
+          "why_interesting": "Front-page pick from Epicurus’s assigned local paper (LiFO (Athens)).",
+          "language": "el",
+          "headline_en": "Books: the most important books of 2026",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lifo.gr%2Fculture%2Fvivlio%2Fta-simantikotera-biblia-toy-2026"
+        },
+        {
+          "headline": "Philosophy of Physical Science",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-physical-science",
+          "why_interesting": "New submission from Epicurus’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "Flak to the Future: The 14th Antigone Competition",
+          "source": "Antigone Journal",
+          "url": "https://antigonejournal.com/2026/12/flak-future-14th-antigone-competition/",
+          "why_interesting": "From Epicurus’s assigned discipline/guild publication (Antigone Journal).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Marquis de Sade",
+      "card": "7 of Cups · Debauch",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "La Provence (Marseille)",
+      "items": [
+        {
+          "headline": "Ligne TGV du Sud-Est : 12 heures pour faire Paris-Marseille en train, la galère pour 500 passagers d'une rame",
+          "source": "La Provence (Marseille)",
+          "url": "https://www.laprovence.com/article/region/1226583780317215/ligne-tgv-du-sud-est-12-heures-pour-faire-paris-marseille-en-train-la-galere-pour-500-passagers-dune-rame",
+          "why_interesting": "Front-page pick from Marquis de Sade’s assigned local paper (La Provence (Marseille)).",
+          "language": "fr",
+          "headline_en": "Southeast TGV line: 12 hours to go from Paris to Marseille by train — an ordeal for 500 passengers",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.laprovence.com%2Farticle%2Fregion%2F1226583780317215%2Fligne-tgv-du-sud-est-12-heures-pour-faire-paris-marseille-en-train-la-galere-pour-500-passagers-dune-rame"
+        },
+        {
+          "headline": "Baby By Ann Rower “Funny how I started off thinking it was my jealousy that did us in, not his, but it was his that was the kicker.” In the Current Issue, Issue 258",
+          "source": "The Paris Review",
+          "url": "https://www.theparisreview.org/fiction/10799/baby-ann-rower",
+          "why_interesting": "From Marquis de Sade’s assigned discipline/guild publication (The Paris Review).",
+          "language": "en"
+        },
+        {
+          "headline": "Mort de Joy, 15 ans : l’autopsie confirme un décès d’origine accidentelle, aucune autre hypothèse envisagée à ce stade",
+          "source": "Midi Libre (Montpellier)",
+          "url": "https://www.midilibre.fr/2026/12/29/disparition-de-joy-15-ans-lautopsie-confirme-une-mort-dorigine-accidentelle-aucune-autre-hypothese-envisagee-a-ce-stade-13724000.php",
+          "why_interesting": "Picked from Marquis de Sade’s assigned alternate regional paper (Midi Libre (Montpellier)).",
+          "language": "fr",
+          "headline_en": "Death of 15-year-old Joy: autopsy confirms accidental death, no other hypothesis considered at this stage",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.midilibre.fr%2F2026%2F12%2F29%2Fdisparition-de-joy-15-ans-lautopsie-confirme-une-mort-dorigine-accidentelle-aucune-autre-hypothese-envisagee-a-ce-stade-13724000.php"
+        }
+      ]
+    },
+    {
+      "member": "Xaviera Hollander",
+      "card": "7 of Cups · Debauch (Reversed)",
+      "group": "Cups",
+      "reversed": true,
+      "opposite": "Marquis de Sade",
+      "primary_source": "AT5 (Amsterdam)",
+      "items": [
+        {
+          "headline": "Linnaeusstraat wint de Gouden Afsluiting 2026",
+          "source": "AT5 (Amsterdam)",
+          "url": "https://www.at5.nl/media/tv-programmas/452/linnaeusstraat-wint-de-gouden-afsluiting-2026",
+          "why_interesting": "Front-page pick from Xaviera Hollander’s assigned local paper (AT5 (Amsterdam)).",
+          "language": "nl",
+          "headline_en": "Linnaeusstraat wins the Golden Road Closure Award 2026",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.at5.nl%2Fmedia%2Ftv-programmas%2F452%2Flinnaeusstraat-wint-de-gouden-afsluiting-2026"
+        },
+        {
+          "headline": "Bruce Jones, Greg Dixxon Star in 1st Installment of 'Hand Fed' From Fisting Inferno",
+          "source": "XBIZ",
+          "url": "https://www.xbiz.com/news/302951/bruce-jones-greg-dixxon-star-in-1st-installment-of-hand-fed-from-fisting-inferno",
+          "why_interesting": "From Xaviera Hollander’s assigned discipline/guild publication (XBIZ).",
+          "language": "en"
+        },
+        {
+          "headline": "De nacht in met beveiligers Halil en Kadir",
+          "source": "AT5 (Amsterdam)",
+          "url": "https://www.at5.nl/media/tv-programmas/573/de-nacht-in-met-beveiligers-halil-en-kadir",
+          "why_interesting": "Front-page pick from Xaviera Hollander’s assigned local paper (AT5 (Amsterdam)).",
+          "language": "nl",
+          "headline_en": "Into the night with security guards Halil and Kadir",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.at5.nl%2Fmedia%2Ftv-programmas%2F573%2Fde-nacht-in-met-beveiligers-halil-en-kadir"
+        }
+      ]
+    },
+    {
+      "member": "Arthur Schopenhauer",
+      "card": "8 of Cups · Indolence",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "hessenschau (Frankfurt / Hesse)",
+      "items": [
+        {
+          "headline": "Interview mit Musik-Expertin \"Haftbefehl will ein abschreckendes Beispiel sein\"",
+          "source": "hessenschau (Frankfurt / Hesse)",
+          "url": "https://www.hessenschau.de/kultur/haftbefehl-will-ein-abschreckendes-beispiel-sein-rap-expertin-im-interview-v1,neues-von-haftbefehl-100.html",
+          "why_interesting": "Front-page pick from Arthur Schopenhauer’s assigned local paper (hessenschau (Frankfurt / Hesse)).",
+          "language": "de",
+          "headline_en": "Interview with music expert: “Haftbefehl wants to be a cautionary example”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.hessenschau.de%2Fkultur%2Fhaftbefehl-will-ein-abschreckendes-beispiel-sein-rap-expertin-im-interview-v1%2Cneues-von-haftbefehl-100.html"
+        },
+        {
+          "headline": "Philosophy of Social Science",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-social-science",
+          "why_interesting": "New submission from Arthur Schopenhauer’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "The Turkey-In-The-Oven Effect",
+          "source": "Philosophy Now",
+          "url": "https://philosophynow.org/issues/177/The_Turkey-In-The-Oven_Effect",
+          "why_interesting": "From Arthur Schopenhauer’s assigned discipline/guild publication (Philosophy Now).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Leni Riefenstahl",
+      "card": "10 of Cups · Satiety",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Berliner Kurier",
+      "items": [
+        {
+          "headline": "Erst bis zu 50 Liter Regen, dann bis zu 30 Zentimeter Schnee: Kräftiges Sturmtief zerbläst das Silvesterwetter",
+          "source": "Berliner Kurier",
+          "url": "https://www.berliner-kurier.de/article/wetter-silvester-neujahr-sturmtief-50-liter-dauerregen-30-zentimeter-schnee-10742942",
+          "why_interesting": "Front-page pick from Leni Riefenstahl’s assigned local paper (Berliner Kurier).",
+          "language": "de",
+          "headline_en": "First up to 50 liters of rain, then up to 30 centimeters of snow: strong storm blows away New Year’s Eve weather",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.berliner-kurier.de%2Farticle%2Fwetter-silvester-neujahr-sturmtief-50-liter-dauerregen-30-zentimeter-schnee-10742942"
+        },
+        {
+          "headline": "Commercial and licensing",
+          "source": "BFI Sight and Sound",
+          "url": "https://www.bfi.org.uk/commercial-licensing",
+          "why_interesting": "From Leni Riefenstahl’s assigned discipline/guild publication (BFI Sight and Sound).",
+          "language": "en"
+        },
+        {
+          "headline": "TuS Niedereimer trauert um „Hännes“ Röttgers: Ein Leben voller Herz",
+          "source": "Westfalenpost",
+          "url": "https://www.wp.de/lokales/arnsberg/article414055842/tus-niedereimer-trauert-um-haennes-roettgers-ein-leben-voller-herz.html",
+          "why_interesting": "Picked from Leni Riefenstahl’s assigned alternate regional paper (Westfalenpost).",
+          "language": "de",
+          "headline_en": "TuS Niedereimer mourns “Hännes” Röttgers: a life full of heart",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wp.de%2Flokales%2Farnsberg%2Farticle414055842%2Ftus-niedereimer-trauert-um-haennes-roettgers-ein-leben-voller-herz.html"
+        }
+      ]
+    },
+    {
+      "member": "Anaïs Nin",
+      "card": "Princess of Cups",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Le Figaro",
+      "items": [
+        {
+          "headline": "Disparition de Joy Valentin en Meurthe-et-Moselle : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-20261229",
+          "why_interesting": "Front-page pick from Anaïs Nin’s assigned local paper (Le Figaro).",
+          "language": "fr",
+          "headline_en": "Disappearance of Joy Valentin in Meurthe-et-Moselle: autopsy confirms accidental cause of the teenager’s death",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lefigaro.fr%2Fflash-actu%2Fdisparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-20261229"
+        },
+        {
+          "headline": "Science Fiction & Fantasy",
+          "source": "Kirkus Reviews",
+          "url": "https://www.kirkusreviews.com/discover-books/science-fiction-fantasy",
+          "why_interesting": "From Anaïs Nin’s assigned discipline/guild publication (Kirkus Reviews).",
+          "language": "en"
+        },
+        {
+          "headline": "Une tempête de neige s’abat sur le Québec: plus de 100 000 pannes",
+          "source": "Noovo Info (Québec)",
+          "url": "https://www.noovo.info/nouvelles/environnement/article/plus-de-20-000-foyers-prives-delectricite-a-travers-le-quebec/",
+          "why_interesting": "Picked from Anaïs Nin’s assigned alternate regional paper (Noovo Info (Québec)).",
+          "language": "fr",
+          "headline_en": "Snowstorm hits Quebec: more than 100,000 power outages",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.noovo.info%2Fnouvelles%2Fenvironnement%2Farticle%2Fplus-de-20-000-foyers-prives-delectricite-a-travers-le-quebec%2F"
+        }
+      ]
+    },
+    {
+      "member": "Richard Francis Burton",
+      "card": "Prince of Cups",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Dawn (Karachi)",
+      "items": [
+        {
+          "headline": "Govt announces power relief package for industries across Pakistan",
+          "source": "Dawn (Karachi)",
+          "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-across-pakistan",
+          "why_interesting": "Front-page pick from Richard Francis Burton’s assigned local paper (Dawn (Karachi)).",
+          "language": "en"
+        },
+        {
+          "headline": "Off-road biker damages football pitch",
+          "source": "Wigan Today",
+          "url": "https://www.wigantoday.net/news/people/wigan-junior-football-club-pitch-damage-9530451",
+          "why_interesting": "Picked from Richard Francis Burton’s assigned alternate regional paper (Wigan Today).",
+          "language": "en"
+        },
+        {
+          "headline": "Govt eyes power tariff cut for industries",
+          "source": "Dawn (Karachi)",
+          "url": "https://www.dawn.com/news/2049791/govt-eyes-power-tariff-cut-for-industries",
+          "why_interesting": "Front-page pick from Richard Francis Burton’s assigned local paper (Dawn (Karachi)).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Sappho",
+      "card": "Queen of Cups",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
+      "items": [
+        {
+          "headline": "Υποκλοπές: Προκαταρκτική για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει σε ερωτήσεις του δικαστηρίου",
+          "source": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
+          "url": "https://www.efsyn.gr/ellada/1540004/ypoklopes-prokatarktiki-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-stis-erotiseis-toy-dikastirioy/",
+          "why_interesting": "Front-page pick from Sappho’s assigned local paper (Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)).",
+          "language": "el",
+          "headline_en": "Wiretapping: preliminary inquiry into Grigoris Dimitriadis’s refusal to answer court questions",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.efsyn.gr%2Fellada%2F1540004%2Fypoklopes-prokatarktiki-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-stis-erotiseis-toy-dikastirioy%2F"
+        },
+        {
+          "headline": "2026: Poetry’s Year in Prose",
+          "source": "Poetry Foundation",
+          "url": "https://www.poetryfoundation.org/articles/1846269/2026-poetrys-year-in-prose",
+          "why_interesting": "From Sappho’s assigned discipline/guild publication (Poetry Foundation).",
+          "language": "en"
+        },
+        {
+          "headline": "Υποκλοπές: Ποινική προκαταρκτική εξέταση για την άρνηση Δημητριάδη να απαντήσει στο δικαστήριο",
+          "source": "Ta Nea (Τα Νέα)",
+          "url": "https://www.tanea.gr/2026/12/29/greece/law/ypoklopes-poiniki-prokatarktiki-eksetasi-gia-tin-arnisi-dimitriadi-na-apantisei-sto-dikastirio/",
+          "why_interesting": "Picked from Sappho’s assigned alternate regional paper (Ta Nea (Τα Νέα)).",
+          "language": "el",
+          "headline_en": "Wiretapping: criminal preliminary investigation into Dimitriadis’s refusal to answer in court",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tanea.gr%2F2026%2F12%2F29%2Fgreece%2Flaw%2Fypoklopes-poiniki-prokatarktiki-eksetasi-gia-tin-arnisi-dimitriadi-na-apantisei-sto-dikastirio%2F"
+        }
+      ]
+    },
+    {
+      "member": "Richard Wagner",
+      "card": "Knight of Cups",
+      "group": "Cups",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Mitteldeutsche Zeitung (Halle)",
+      "items": [
+        {
+          "headline": "Bitteres ende eines Lebenswerks",
+          "source": "Mitteldeutsche Zeitung (Halle)",
+          "url": "https://www.mz.de/lokal/merseburg/augenarzt-praxis-schliessung-aerztemangel-4380698",
+          "why_interesting": "Front-page pick from Richard Wagner’s assigned local paper (Mitteldeutsche Zeitung (Halle)).",
+          "language": "de",
+          "headline_en": "Bitter end to a life’s work",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mz.de%2Flokal%2Fmerseburg%2Faugenarzt-praxis-schliessung-aerztemangel-4380698"
+        },
+        {
+          "headline": "An ABC of 2026: Bachtrack’s year in review",
+          "source": "Bachtrack",
+          "url": "https://bachtrack.com/feature-abc-of-2026-year-in-review-december-2026",
+          "why_interesting": "From Richard Wagner’s assigned discipline/guild publication (Bachtrack).",
+          "language": "en"
+        },
+        {
+          "headline": "Saalfelder Biersuppe und weitere Rezepte: So feierte die Industriellen-Familie Hüther",
+          "source": "Ostthüringer Zeitung (Gera)",
+          "url": "https://www.otz.de/lokales/saalfeld-rudolstadt/article414048976/saalfelder-biersuppe-und-weitere-rezepte-so-feierte-die-industriellen-familie-huether.html",
+          "why_interesting": "Picked from Richard Wagner’s assigned alternate regional paper (Ostthüringer Zeitung (Gera)).",
+          "language": "de",
+          "headline_en": "Saalfeld beer soup and other recipes: how the Hüther industrialist family celebrated",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.otz.de%2Flokales%2Fsaalfeld-rudolstadt%2Farticle414048976%2Fsaalfelder-biersuppe-und-weitere-rezepte-so-feierte-die-industriellen-familie-huether.html"
+        }
+      ]
+    },
+    {
+      "member": "René Descartes",
+      "card": "Ace of Swords",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Le Progrès (Lyon)",
+      "items": [
+        {
+          "headline": "Saône-et-Loire. « Les défunts n’ont jamais eu autant de visites » : les fans de",
+          "source": "Le Progrès (Lyon)",
+          "url": "https://www.leprogres.fr/culture-loisirs/2026/12/29/les-defunts-n-ont-jamais-eu-autant-de-visites-les-fans-de-changer-l-eau-des-fleurs-affluent-au-cimetiere-du-film",
+          "why_interesting": "Front-page pick from René Descartes’s assigned local paper (Le Progrès (Lyon)).",
+          "language": "fr",
+          "headline_en": "Saône-et-Loire: “The dead have never had so many visitors” — fans of…",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.leprogres.fr%2Fculture-loisirs%2F2026%2F12%2F29%2Fles-defunts-n-ont-jamais-eu-autant-de-visites-les-fans-de-changer-l-eau-des-fleurs-affluent-au-cimetiere-du-film"
+        },
+        {
+          "headline": "Philosophy of Probability",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/browse/philosophy-of-probability",
+          "why_interesting": "New submission from René Descartes’s assigned research feed (PhilPapers — recent books and articles).",
+          "language": "en"
+        },
+        {
+          "headline": "What does it take to see the world with a skater’s eye?",
+          "source": "Psyche",
+          "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+          "why_interesting": "From René Descartes’s assigned discipline/guild publication (Psyche).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Desiderius Erasmus",
+      "card": "2 of Swords · Peace",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Nederlands Dagblad",
+      "items": [
+        {
+          "headline": "Christelijke scholen gepikeerd door aantijgingen premier Jetten. ‘Hij gaat boekje ver te buiten’",
+          "source": "Nederlands Dagblad",
+          "url": "https://www.nd.nl/nieuws/politiek/1344111/christelijke-scholen-gepikeerd-door-aantijgingen-premier-jetten-hij-gaat-boekje-ver-te-buiten",
+          "why_interesting": "Front-page pick from Desiderius Erasmus’s assigned local paper (Nederlands Dagblad).",
+          "language": "nl",
+          "headline_en": "Christian schools stung by Prime Minister Jetten’s allegations: “He is going far too far”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nd.nl%2Fnieuws%2Fpolitiek%2F1344111%2Fchristelijke-scholen-gepikeerd-door-aantijgingen-premier-jetten-hij-gaat-boekje-ver-te-buiten"
+        },
+        {
+          "headline": "Auden’s Cure for the Post-Christmas Blues",
+          "source": "Commonweal",
+          "url": "https://www.commonwealmagazine.org/what-comes-after",
+          "why_interesting": "From Desiderius Erasmus’s assigned discipline/guild publication (Commonweal).",
+          "language": "en"
+        },
+        {
+          "headline": "Meerdere banken offline vanwege veiligheidsincident • Klanten NIBC kunnen weer bij spaarrekening",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/meerdere-banken-offline-vanwege-veiligheidsincident-klanten-nibc-kunnen-weer-bij-spaarrekening",
+          "why_interesting": "Picked from Desiderius Erasmus’s assigned alternate regional paper (Reformatorisch Dagblad).",
+          "language": "nl",
+          "headline_en": "Several banks offline due to security incident • NIBC customers can access savings accounts again",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rd.nl%2Fartikel%2Fmeerdere-banken-offline-vanwege-veiligheidsincident-klanten-nibc-kunnen-weer-bij-spaarrekening"
+        }
+      ]
+    },
+    {
+      "member": "Mary Shelley",
+      "card": "3 of Swords · Sorrow",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Oxford Mail",
+      "items": [
+        {
+          "headline": "The Fall issue is out now!",
+          "source": "Bookforum",
+          "url": "https://www.bookforum.com/papertrail/the-fall-issue-is-out-now-63225",
+          "why_interesting": "From Mary Shelley’s assigned discipline/guild publication (Bookforum).",
+          "language": "en"
+        },
+        {
+          "headline": "We Should All Be Therapists Communists",
+          "source": "Bookforum",
+          "url": "https://www.bookforum.com/print/3302/we-should-all-be-therapists-communists-63087",
+          "why_interesting": "From Mary Shelley’s assigned discipline/guild publication (Bookforum).",
+          "language": "en"
+        },
+        {
+          "headline": "The Ticket That Exploded",
+          "source": "Bookforum",
+          "url": "https://www.bookforum.com/print/3302/the-ticket-that-exploded-63089",
+          "why_interesting": "From Mary Shelley’s assigned discipline/guild publication (Bookforum).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Napoleon Bonaparte",
+      "card": "5 of Swords · Defeat",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Sud Ouest (Bordeaux)",
+      "items": [
+        {
+          "headline": "Présidentielle 2027 : avec « Ma voix pour l’Élysée », « Sud Ouest » lance sa consultation citoyenne sur dix grands thèmes",
+          "source": "Sud Ouest (Bordeaux)",
+          "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-avec-ma-voix-pour-l-elysee-sud-ouest-lance-sa-consultation-citoyenne-sur-dix-grands-themes-31943631.php",
+          "why_interesting": "Front-page pick from Napoleon Bonaparte’s assigned local paper (Sud Ouest (Bordeaux)).",
+          "language": "fr",
+          "headline_en": "2027 presidential election: with “My Voice for the Élysée,” Sud Ouest launches a citizens’ consultation on ten major themes",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.sudouest.fr%2Felections%2Fpresidentielle%2Fpresidentielle-2027-avec-ma-voix-pour-l-elysee-sud-ouest-lance-sa-consultation-citoyenne-sur-dix-grands-themes-31943631.php"
+        },
+        {
+          "headline": "US prepared for retaliation by Cuba that never came",
+          "source": "Military Times",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+          "why_interesting": "From Napoleon Bonaparte’s assigned discipline/guild publication (Military Times).",
+          "language": "en"
+        },
+        {
+          "headline": "Michel, 70 ans. Coiffeur à son compte depuis 1979 : « J’ai pris ma retraite en 2021, mais je continue, ...",
+          "source": "L'Est Républicain",
+          "url": "https://www.estrepublicain.fr/elections/2026/12/29/michel-coiffeur-j-ai-pris-ma-retraite-en-2021-mais-je-continue-j-attends-de-voir-venir",
+          "why_interesting": "Picked from Napoleon Bonaparte’s assigned alternate regional paper (L'Est Républicain).",
+          "language": "fr",
+          "headline_en": "Michel, 70, self-employed hairdresser since 1979: “I retired in 2021, but I keep working…”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.estrepublicain.fr%2Felections%2F2026%2F12%2F29%2Fmichel-coiffeur-j-ai-pris-ma-retraite-en-2021-mais-je-continue-j-attends-de-voir-venir"
+        }
+      ]
+    },
+    {
+      "member": "Ronald Ross",
+      "card": "6 of Swords · Science",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The Indian Express",
+      "items": [
+        {
+          "headline": "‘Won’t give names of candidates to Samajwadi Party…baat khatam’: UP Congress in-charge",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/political-pulse/congress-sp-seat-sharing-talks-up-rajendra-pal-gautam-11025740/",
+          "why_interesting": "Front-page pick from Ronald Ross’s assigned local paper (The Indian Express).",
+          "language": "en"
+        },
+        {
+          "headline": "Magnitude of tuberculosis and its associated factors among war affected under-five children with severe acute malnutrition in general hospitals of Tigray region, Ethiopia, 2021- 2024: Retrospective cross-sectional study.",
+          "source": "PubMed — malaria, newest first",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250074/",
+          "why_interesting": "New submission from Ronald Ross’s assigned research feed (PubMed — malaria, newest first).",
+          "language": "en"
+        },
+        {
+          "headline": "Group says legal interference blocked retraction of fourth paper by Monash economist",
+          "source": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/12/29/group-says-legal-interference-blocked-retraction-monash-economist-asad-islam/",
+          "why_interesting": "From Ronald Ross’s assigned discipline/guild publication (Retraction Watch).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "J. Edgar Hoover",
+      "card": "8 of Swords · Interference",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Roll Call (Capitol Hill)",
+      "items": [
+        {
+          "headline": "Why Don Bacon isn’t done with politics",
+          "source": "Roll Call (Capitol Hill)",
+          "url": "https://www.rollcall.com/2026/12/29/don-bacon-not-done-with-politics",
+          "why_interesting": "Front-page pick from J. Edgar Hoover’s assigned local paper (Roll Call (Capitol Hill)).",
+          "language": "en"
+        },
+        {
+          "headline": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+          "source": "Just Security",
+          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/",
+          "why_interesting": "From J. Edgar Hoover’s assigned discipline/guild publication (Just Security).",
+          "language": "en"
+        },
+        {
+          "headline": "New manufacturing program brings hands-on learning to Detroit, Dearborn middle school students",
+          "source": "BridgeDetroit",
+          "url": "https://www.bridgedetroit.com/detroit-dearborn-schools-manufacturing-training-program/",
+          "why_interesting": "Picked from J. Edgar Hoover’s assigned alternate regional paper (BridgeDetroit).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Gaston Bullock Means",
+      "card": "8 of Swords · Interference (Reversed)",
+      "group": "Swords",
+      "reversed": true,
+      "opposite": "J. Edgar Hoover",
+      "primary_source": "Washington City Paper",
+      "items": [
+        {
+          "headline": "The Needle: Whistleblower Reports AI Air Traffic Control System Is Rushed, ICE Has Arrested 68,000 U.S. Citizens, the Labor Market Is Hurting Black Women the Most, and More",
+          "source": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800233/the-needle-whistleblower-reports-ai-air-traffic-control-system-is-rushed-ice-has-arrested-68000-u-s-citizens-the-labor-market-is-hurting-black-women-the-most-and-more/",
+          "why_interesting": "Front-page pick from Gaston Bullock Means’s assigned local paper (Washington City Paper).",
+          "language": "en"
+        },
+        {
+          "headline": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
+          "source": "ProPublica",
+          "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
+          "why_interesting": "From Gaston Bullock Means’s assigned discipline/guild publication (ProPublica).",
+          "language": "en"
+        },
+        {
+          "headline": "Signature Theatre’s The Secret Garden Is a Musical and Visual Bouquet",
+          "source": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/799975/signature-theatres-the-secret-garden-is-a-musical-and-visual-bouquet/",
+          "why_interesting": "Front-page pick from Gaston Bullock Means’s assigned local paper (Washington City Paper).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Martin Heidegger",
+      "card": "9 of Swords · Cruelty",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Schwäbische Zeitung",
+      "items": [
+        {
+          "headline": "Lidl hat noch gar nicht auf, die Schlange ist schon lang: Um 7.04 Uhr zeigen die Männer, was sie ergattert haben",
+          "source": "Schwäbische Zeitung",
+          "url": "https://www.schwaebische.de/regional/ulm-alb-donau/ehingen/24-minuten-schlange-fuer-sekunden-knall-warum-fans-fuers-silvesterfeuerwerk-frueh-aufstehen-5115633",
+          "why_interesting": "Front-page pick from Martin Heidegger’s assigned local paper (Schwäbische Zeitung).",
+          "language": "de",
+          "headline_en": "Lidl isn’t even open yet and the line is already long: at 7:04 a.m. the men show what they managed to grab",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.schwaebische.de%2Fregional%2Fulm-alb-donau%2Fehingen%2F24-minuten-schlange-fuer-sekunden-knall-warum-fans-fuers-silvesterfeuerwerk-frueh-aufstehen-5115633"
+        },
+        {
+          "headline": "Angriff in der Drogerie: Bad Langensalzaer (29) flippt komplett aus – Polizeieinsatz",
+          "source": "Thüringer Allgemeine (Erfurt)",
+          "url": "https://www.thueringer-allgemeine.de/lokales/unstrut-hainich-kreis/article414055531/angriff-in-der-drogerie-bad-langensalzaer-29-flippt-komplett-aus-polizeieinsatz.html",
+          "why_interesting": "Picked from Martin Heidegger’s assigned alternate regional paper (Thüringer Allgemeine (Erfurt)).",
+          "language": "de",
+          "headline_en": "Attack in a drugstore: 29-year-old from Bad Langensalza snaps completely — police called in",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.thueringer-allgemeine.de%2Flokales%2Funstrut-hainich-kreis%2Farticle414055531%2Fangriff-in-der-drogerie-bad-langensalzaer-29-flippt-komplett-aus-polizeieinsatz.html"
+        },
+        {
+          "headline": "Millionen bekommen deutlich mehr Rente: Dazu gibt es einige Änderungen",
+          "source": "Schwäbische Zeitung",
+          "url": "https://www.schwaebische.de/politik/millionen-bekommen-deutlich-mehr-rente-dazu-gibt-es-einige-anderungen-5115176",
+          "why_interesting": "Front-page pick from Martin Heidegger’s assigned local paper (Schwäbische Zeitung).",
+          "language": "de",
+          "headline_en": "Millions to get significantly higher pensions: several changes are coming",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.schwaebische.de%2Fpolitik%2Fmillionen-bekommen-deutlich-mehr-rente-dazu-gibt-es-einige-anderungen-5115176"
+        }
+      ]
+    },
+    {
+      "member": "Julius Caesar",
+      "card": "10 of Swords · Ruin",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Il Tempo (Rome)",
+      "items": [
+        {
+          "headline": "Tajani in Senato: “No criticità per i 1.500 italiani a Cuba. Favoriamo dialogo”",
+          "source": "Il Tempo (Rome)",
+          "url": "https://www.iltempo.it/news/politica/tajani-in-senato-no-criticita-per-i-1500-italiani-a-cuba-favoriamo-dialogo/",
+          "why_interesting": "Front-page pick from Julius Caesar’s assigned local paper (Il Tempo (Rome)).",
+          "language": "it",
+          "headline_en": "Tajani in the Senate: “No critical issues for the 1,500 Italians in Cuba. We favor dialogue”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.iltempo.it%2Fnews%2Fpolitica%2Ftajani-in-senato-no-criticita-per-i-1500-italiani-a-cuba-favoriamo-dialogo%2F"
+        },
+        {
+          "headline": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+          "source": "War on the Rocks",
+          "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+          "why_interesting": "From Julius Caesar’s assigned discipline/guild publication (War on the Rocks).",
+          "language": "en"
+        },
+        {
+          "headline": "Suite da 3.700 euro, cenoni da 500. Caro Capodanno a Roma, quanto mi costi!",
+          "source": "RomaToday",
+          "url": "https://www.romatoday.it/dossier/economia/quanto-costa-capodanno-roma-hotel-cenoni-rincari-gennaio.html",
+          "why_interesting": "Picked from Julius Caesar’s assigned alternate regional paper (RomaToday).",
+          "language": "it",
+          "headline_en": "3,700-euro suites, 500-euro dinners: pricey New Year’s Eve in Rome, how much you cost me!",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.romatoday.it%2Fdossier%2Feconomia%2Fquanto-costa-capodanno-roma-hotel-cenoni-rincari-gennaio.html"
+        }
+      ]
+    },
+    {
+      "member": "Elisabeth of Bohemia",
+      "card": "Princess of Swords",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Le Courrier (Geneva)",
+      "items": [
+        {
+          "headline": "Laura Cazador , l’art pour arme",
+          "source": "Le Courrier (Geneva)",
+          "url": "https://lecourrier.ch/2026/12/23/laura-cazador-lart-pour-arme/",
+          "why_interesting": "Front-page pick from Elisabeth of Bohemia’s assigned local paper (Le Courrier (Geneva)).",
+          "language": "fr",
+          "headline_en": "Laura Cazador: art as a weapon",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Flecourrier.ch%2F2026%2F12%2F23%2Flaura-cazador-lart-pour-arme%2F"
+        },
+        {
+          "headline": "Our Most Popular Articles of 2026",
+          "source": "First Things",
+          "url": "https://firstthings.com/our-most-popular-articles-of-2026/",
+          "why_interesting": "From Elisabeth of Bohemia’s assigned discipline/guild publication (First Things).",
+          "language": "en"
+        },
+        {
+          "headline": "Plus de 110 000 foyers québécois privés de courant en raison de la tempête de neige",
+          "source": "Le Devoir (Montréal)",
+          "url": "https://www.ledevoir.com/actualites/societe/1035275/foyers-quebecois-prives-courant-raison-tempete-neige",
+          "why_interesting": "Picked from Elisabeth of Bohemia’s assigned alternate regional paper (Le Devoir (Montréal)).",
+          "language": "fr",
+          "headline_en": "More than 110,000 Quebec households without power due to the snowstorm",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ledevoir.com%2Factualites%2Fsociete%2F1035275%2Ffoyers-quebecois-prives-courant-raison-tempete-neige"
+        }
+      ]
+    },
+    {
+      "member": "Voltaire",
+      "card": "Prince of Swords",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "L'Humanité",
+      "items": [
+        {
+          "headline": "« On ne pourra pas dormir » : après l’attaque des États-Unis, les Cubains entre crainte et détermination",
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/monde/cuba/on-ne-pourra-pas-dormir-apres-lattaque-des-etats-unis-les-cubains-entre-crainte-et-determination",
+          "why_interesting": "Front-page pick from Voltaire’s assigned local paper (L'Humanité).",
+          "language": "fr",
+          "headline_en": "“We won’t be able to sleep”: after the US attack, Cubans caught between fear and determination",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.humanite.fr%2Fmonde%2Fcuba%2Fon-ne-pourra-pas-dormir-apres-lattaque-des-etats-unis-les-cubains-entre-crainte-et-determination"
+        },
+        {
+          "headline": "Atlas of American Belonging",
+          "source": "Religion News Service",
+          "url": "https://religionnews.com/the-atlas-of-american-belonging/",
+          "why_interesting": "From Voltaire’s assigned discipline/guild publication (Religion News Service).",
+          "language": "en"
+        },
+        {
+          "headline": "Tempête hivernale au Québec Plus de 100 000 foyers sont privés d’électricité",
+          "source": "La Presse (Montréal)",
+          "url": "https://www.lapresse.ca/actualites/2026-12-29/tempete-hivernale-au-quebec/plus-de-100-000-foyers-sont-prives-d-electricite.php",
+          "why_interesting": "Picked from Voltaire’s assigned alternate regional paper (La Presse (Montréal)).",
+          "language": "fr",
+          "headline_en": "Winter storm in Quebec: more than 100,000 households without electricity",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lapresse.ca%2Factualites%2F2026-12-29%2Ftempete-hivernale-au-quebec%2Fplus-de-100-000-foyers-sont-prives-d-electricite.php"
+        }
+      ]
+    },
+    {
+      "member": "Hypatia of Alexandria",
+      "card": "Queen of Swords",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Proto Thema (Πρώτο Θέμα)",
+      "items": [
+        {
+          "headline": "Αποκάλυψη Axios για την επίθεση στην Κούβα: Ο Τραμπ «πήρε γεύση αίματος» με τη Βενεζουέλα και ήθελε να το ξαναζήσει",
+          "source": "Proto Thema (Πρώτο Θέμα)",
+          "url": "https://www.protothema.gr/world/article/1934712/apokalupsi-axios-gia-tin-epithesi-stin-kouva-o-trab-glukathike-me-ti-venezouela-kai-ithele-na-to-xanazisei/",
+          "why_interesting": "Front-page pick from Hypatia of Alexandria’s assigned local paper (Proto Thema (Πρώτο Θέμα)).",
+          "language": "el",
+          "headline_en": "Axios revelation on the Cuba attack: Trump “got a taste of blood” with Venezuela and wanted to relive it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.protothema.gr%2Fworld%2Farticle%2F1934712%2Fapokalupsi-axios-gia-tin-epithesi-stin-kouva-o-trab-glukathike-me-ti-venezouela-kai-ithele-na-to-xanazisei%2F"
+        },
+        {
+          "headline": "Koszul duality for toric varieties",
+          "source": "arXiv math.AG — new submissions",
+          "url": "https://arxiv.org/abs/2612.41571",
+          "why_interesting": "New submission from Hypatia of Alexandria’s assigned research feed (arXiv math.AG — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "MAA Announces Amplifying Mathematical Practice (AMP) Fellows",
+          "source": "MAA",
+          "url": "https://maa.org/news/maa-announces-amplifying-mathematical-practice-amp-fellows/",
+          "why_interesting": "From Hypatia of Alexandria’s assigned discipline/guild publication (MAA).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Bertrand Russell",
+      "card": "Knight of Swords",
+      "group": "Swords",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The Guardian",
+      "items": [
+        {
+          "headline": "Struggling Students Without Diagnoses",
+          "source": "Daily Nous",
+          "url": "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/",
+          "why_interesting": "New submission from Bertrand Russell’s assigned research feed (Daily Nous).",
+          "language": "en"
+        },
+        {
+          "headline": "The Methods of Ethics: The Poem",
+          "source": "Daily Nous",
+          "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
+          "why_interesting": "From Bertrand Russell’s assigned discipline/guild publication (Daily Nous).",
+          "language": "en"
+        },
+        {
+          "headline": "The Well-Rounded Grad Student (guest post)",
+          "source": "Daily Nous",
+          "url": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/",
+          "why_interesting": "New submission from Bertrand Russell’s assigned research feed (Daily Nous).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Isaac Newton",
+      "card": "Ace of Disks",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "East Anglian Daily Times",
+      "items": [
+        {
+          "headline": "Stochastic flight dynamics of slender and disc-shaped projectiles: A baguette versus naan throw-off",
+          "source": "arXiv physics.class-ph — new submissions",
+          "url": "https://arxiv.org/abs/2612.42734",
+          "why_interesting": "New submission from Isaac Newton’s assigned research feed (arXiv physics.class-ph — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+          "source": "Quanta Magazine — Physics",
+          "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
+          "why_interesting": "From Isaac Newton’s assigned discipline/guild publication (Quanta Magazine — Physics).",
+          "language": "en"
+        },
+        {
+          "headline": "Pulsating sources pushed by their own waves",
+          "source": "arXiv physics.class-ph — new submissions",
+          "url": "https://arxiv.org/abs/2612.42806",
+          "why_interesting": "New submission from Isaac Newton’s assigned research feed (arXiv physics.class-ph — new submissions).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Charles Darwin",
+      "card": "2 of Disks · Change",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Norwich Evening News",
+      "items": [
+        {
+          "headline": "Multiscale Kinetic Modelling of Tumour--Immune Bistability Mediated by Subcellular Messengers",
+          "source": "arXiv q-bio.PE (Populations and Evolution) — new submissions",
+          "url": "https://arxiv.org/abs/2612.42354",
+          "why_interesting": "New submission from Charles Darwin’s assigned research feed (arXiv q-bio.PE (Populations and Evolution) — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Insilico Medicine’s Self-Tested AI Drug Raises Concerns Among Experts",
+          "source": "The Scientist",
+          "url": "https://www.the-scientist.com/insilico-medicine-s-self-tested-ai-drug-raises-concerns-among-experts-75379",
+          "why_interesting": "From Charles Darwin’s assigned discipline/guild publication (The Scientist).",
+          "language": "en"
+        },
+        {
+          "headline": "‘Heavy snow’ to hit parts of Shropshire on New Year’s Day",
+          "source": "Shropshire Star",
+          "url": "https://www.shropshirestar.com/news/met-office-snow-shropshire-weather-forecast-9530461",
+          "why_interesting": "Picked from Charles Darwin’s assigned alternate regional paper (Shropshire Star).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Marie Curie",
+      "card": "3 of Disks · Work",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Rzeczpospolita",
+      "items": [
+        {
+          "headline": "Cristiano Ronaldo zaapelował o zakończenie wojen. „Proszę, wielcy ludzie”",
+          "source": "Rzeczpospolita",
+          "url": "https://sport.rp.pl/pilka-nozna/art45692881-cristiano-ronaldo-zaapelowal-o-zakonczenie-wojen-prosze-wielcy-ludzie",
+          "why_interesting": "Front-page pick from Marie Curie’s assigned local paper (Rzeczpospolita).",
+          "language": "pl",
+          "headline_en": "Cristiano Ronaldo appeals for an end to wars: “Please, great people”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fsport.rp.pl%2Fpilka-nozna%2Fart45692881-cristiano-ronaldo-zaapelowal-o-zakonczenie-wojen-prosze-wielcy-ludzie"
+        },
+        {
+          "headline": "Timelike Compton Scattering on a virtual pion target",
+          "source": "arXiv nucl-ex — new submissions",
+          "url": "https://arxiv.org/abs/2612.39448",
+          "why_interesting": "New submission from Marie Curie’s assigned research feed (arXiv nucl-ex — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Chemicals industry roundup 2026",
+          "source": "Chemistry World",
+          "url": "https://www.chemistryworld.com/news/chemicals-industry-roundup-2026/4024698.article",
+          "why_interesting": "From Marie Curie’s assigned discipline/guild publication (Chemistry World).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Thomas Hobbes",
+      "card": "4 of Disks · Power",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Gazette & Herald (Wiltshire)",
+      "items": [
+        {
+          "headline": "Ministers and their teams",
+          "source": "Institute for Government",
+          "url": "https://www.instituteforgovernment.org.uk/ifg-academy/ministers",
+          "why_interesting": "From Thomas Hobbes’s assigned discipline/guild publication (Institute for Government).",
+          "language": "en"
+        },
+        {
+          "headline": "Dad diagnosed with cruel incurable disease on Christmas Eve",
+          "source": "Derbyshire Times",
+          "url": "https://www.derbyshiretimes.co.uk/news/people/family-appeal-for-help-after-chesterfield-dad-diagnosed-with-cruel-incurable-disease-on-christmas-eve-9530487",
+          "why_interesting": "Picked from Thomas Hobbes’s assigned alternate regional paper (Derbyshire Times).",
+          "language": "en"
+        },
+        {
+          "headline": "The 15 Most Read Byline Times Stories of 2026",
+          "source": "Byline Times",
+          "url": "https://bylinetimes.com/2026/12/23/the-15-most-read-byline-times-stories-of-2026/",
+          "why_interesting": "Picked from Thomas Hobbes’s assigned alternate regional paper (Byline Times).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Thomas Jefferson",
+      "card": "5 of Disks · Worry",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Virginia Mercury",
+      "items": [
+        {
+          "headline": "Virginia Democrats slam Trump’s Cuba strike, vow to rein in president’s war powers",
+          "source": "Virginia Mercury",
+          "url": "https://virginiamercury.com/2026/12/29/virginia-democrats-slam-trumps-cuba-strike-vow-to-rein-in-presidents-war-powers/",
+          "why_interesting": "Front-page pick from Thomas Jefferson’s assigned local paper (Virginia Mercury).",
+          "language": "en"
+        },
+        {
+          "headline": "Thoreau’s Cabin Was Not a Cabin",
+          "source": "History News Network",
+          "url": "https://www.historynewsnetwork.org/article/186131",
+          "why_interesting": "From Thomas Jefferson’s assigned discipline/guild publication (History News Network).",
+          "language": "en"
+        },
+        {
+          "headline": "Nor’easter slams Virginia with heaps of snow and strong winds, leaves over 250,000 without power",
+          "source": "Virginia Mercury",
+          "url": "https://virginiamercury.com/2026/12/28/noreaster-slams-virginia-with-heaps-of-snow-and-strong-winds-leaves-over-250000-without-power/",
+          "why_interesting": "Picked from Thomas Jefferson’s assigned alternate regional paper (Virginia Mercury).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Grace Murray Hopper",
+      "card": "6 of Disks · Success",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Gothamist (New York)",
+      "items": [
+        {
+          "headline": "Recycling workforce of NYC canners hope for a raise from Albany",
+          "source": "Gothamist (New York)",
+          "url": "https://gothamist.com/news/recycling-workforce-of-nyc-canners-hope-for-a-raise-from-albany",
+          "why_interesting": "Front-page pick from Grace Murray Hopper’s assigned local paper (Gothamist (New York)).",
+          "language": "en"
+        },
+        {
+          "headline": "Bounding the expected number of faults revealed by further testing effort: likelihood-based enclosures for an NHPP reliability growth model",
+          "source": "arXiv cs.SE — new submissions",
+          "url": "https://arxiv.org/abs/2612.41581",
+          "why_interesting": "New submission from Grace Murray Hopper’s assigned research feed (arXiv cs.SE — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "Linux man-pages are no longer maintained due to lack of funding",
+          "source": "Lobsters",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+          "why_interesting": "From Grace Murray Hopper’s assigned discipline/guild publication (Lobsters).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "George C. Wallace",
+      "card": "7 of Disks · Failure",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Alabama Reflector",
+      "items": [
+        {
+          "headline": "in Photos: Alabama’s Legislative Session",
+          "source": "Alabama Reflector",
+          "url": "https://alabamareflector.com/2026/12/29/photos-of-the-year-alabama-legislatures-2026-legislative-session/",
+          "why_interesting": "Front-page pick from George C. Wallace’s assigned local paper (Alabama Reflector).",
+          "language": "en"
+        },
+        {
+          "headline": "New Alabama laws take effect Friday, with more to come in 2027",
+          "source": "Alabama Political Reporter",
+          "url": "https://www.alreporter.com/2026/12/29/new-alabama-laws-2027",
+          "why_interesting": "Picked from George C. Wallace’s assigned alternate regional paper (Alabama Political Reporter).",
+          "language": "en"
+        },
+        {
+          "headline": "Alabama State Board of Education approves energy, natural resources study course",
+          "source": "Alabama Reflector",
+          "url": "https://alabamareflector.com/2026/12/29/alabama-state-board-of-education-approves-course-of-study-for-new-career-tech-cluster/",
+          "why_interesting": "Front-page pick from George C. Wallace’s assigned local paper (Alabama Reflector).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "George Washington",
+      "card": "8 of Disks · Prudence",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Cardinal News (southwest Virginia)",
+      "items": [
+        {
+          "headline": "Botetourt County board approves new performance agreement with Google data centers",
+          "source": "Cardinal News (southwest Virginia)",
+          "url": "https://cardinalnews.org/2026/12/29/botetourt-county-board-approves-new-performance-agreement-with-google/",
+          "why_interesting": "Front-page pick from George Washington’s assigned local paper (Cardinal News (southwest Virginia)).",
+          "language": "en"
+        },
+        {
+          "headline": "Database of Mount Vernon's Enslaved Community",
+          "source": "Mount Vernon, Lambert Institute for Digital History",
+          "url": "https://www.mountvernon.org/george-washington/slavery/slavery-database",
+          "why_interesting": "From George Washington’s assigned discipline/guild publication (Mount Vernon, Lambert Institute for Digital History).",
+          "language": "en"
+        },
+        {
+          "headline": "Augusta County opens emergency weather shelter at Stuarts Draft High School",
+          "source": "Augusta Free Press (Virginia)",
+          "url": "https://augustafreepress.com/news/augusta-county-opens-emergency-weather-shelter-at-stuarts-draft-high-school/",
+          "why_interesting": "Picked from George Washington’s assigned alternate regional paper (Augusta Free Press (Virginia)).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Émilie du Châtelet",
+      "card": "9 of Disks · Gain",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "L'Alsace",
+      "items": [
+        {
+          "headline": "Olivier, 74 ans. Pour ce gaulliste convaincu de Herbitzheim, « il faut arrêter avec les promesses en ...",
+          "source": "L'Alsace",
+          "url": "https://www.lalsace.fr/elections/2026/12/29/pour-ce-gaulliste-convaincu-il-faut-arreter-avec-les-promesses-en-l-air",
+          "why_interesting": "Front-page pick from Émilie du Châtelet’s assigned local paper (L'Alsace).",
+          "language": "fr",
+          "headline_en": "Olivier, 74: for this convinced Gaullist from Herbitzheim, “we have to stop with empty promises…”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lalsace.fr%2Felections%2F2026%2F12%2F29%2Fpour-ce-gaulliste-convaincu-il-faut-arreter-avec-les-promesses-en-l-air"
+        },
+        {
+          "headline": "Newton's second law: not so elementary (as it may seem)",
+          "source": "arXiv physics.hist-ph — new submissions",
+          "url": "https://arxiv.org/abs/1502.04303",
+          "why_interesting": "New submission from Émilie du Châtelet’s assigned research feed (arXiv physics.hist-ph — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "The AI Avalanche Continues to Sweep Over Math",
+          "source": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+          "why_interesting": "From Émilie du Châtelet’s assigned discipline/guild publication (Quanta Magazine).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Adam Smith",
+      "card": "10 of Disks · Wealth",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "The Herald (Glasgow)",
+      "items": [
+        {
+          "headline": "From Black Box to Glass Box: Explaining and Verifying Policy Effects in a Computable General Equilibrium Model of Korea",
+          "source": "arXiv econ.GN (General Economics) — new submissions",
+          "url": "https://arxiv.org/abs/2612.42219",
+          "why_interesting": "New submission from Adam Smith’s assigned research feed (arXiv econ.GN (General Economics) — new submissions).",
+          "language": "en"
+        },
+        {
+          "headline": "AI and the Pipeline of Experts",
+          "source": "Marginal Revolution",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html",
+          "why_interesting": "From Adam Smith’s assigned discipline/guild publication (Marginal Revolution).",
+          "language": "en"
+        },
+        {
+          "headline": "Doncaster Sheffield Airport's future",
+          "source": "The Yorkshire Post",
+          "url": "https://www.yorkshirepost.co.uk/topic/doncaster-sheffield-airport",
+          "why_interesting": "Picked from Adam Smith’s assigned alternate regional paper (The Yorkshire Post).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Artemisia Gentileschi",
+      "card": "Princess of Disks",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Il Fatto Quotidiano",
+      "items": [
+        {
+          "headline": "La Slovacchia non firma: “Noi abbiamo condannato l’azione di Trump. Nel documento Ue gli Usa mai citati come responsabili”",
+          "source": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/29/attacco-usa-cuba-slovacchia-non-firma-dichiarazione-ue/8615256/",
+          "why_interesting": "Front-page pick from Artemisia Gentileschi’s assigned local paper (Il Fatto Quotidiano).",
+          "language": "it",
+          "headline_en": "Slovakia refuses to sign: “We condemned Trump’s action. In the EU text the US is never named as responsible”",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilfattoquotidiano.it%2F2026%2F12%2F29%2Fattacco-usa-cuba-slovacchia-non-firma-dichiarazione-ue%2F8615256%2F"
+        },
+        {
+          "headline": "Artists Who Were Christmas Miracles",
+          "source": "Hyperallergic",
+          "url": "https://hyperallergic.com/10-artists-who-were-christmas-miracles/",
+          "why_interesting": "From Artemisia Gentileschi’s assigned discipline/guild publication (Hyperallergic).",
+          "language": "en"
+        },
+        {
+          "headline": "Per i giornali di destra l'aggressione è colpa di Cuba",
+          "source": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/29/cuba-sanzioni-usa-destra-italiana-notizie/8615050/",
+          "why_interesting": "Front-page pick from Artemisia Gentileschi’s assigned local paper (Il Fatto Quotidiano).",
+          "language": "it",
+          "headline_en": "For right-wing newspapers, the aggression is Cuba’s fault",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilfattoquotidiano.it%2F2026%2F12%2F29%2Fcuba-sanzioni-usa-destra-italiana-notizie%2F8615050%2F"
+        }
+      ]
+    },
+    {
+      "member": "E. O. Wilson",
+      "card": "Prince of Disks",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "BirminghamWatch",
+      "items": [
+        {
+          "headline": "Birmingham council approves vacant building registry",
+          "source": "BirminghamWatch",
+          "url": "https://birminghamwatch.org/2026/12/23/birmingham-council-approves-vacant-building-registry/",
+          "why_interesting": "Front-page pick from E. O. Wilson’s assigned local paper (BirminghamWatch).",
+          "language": "en"
+        },
+        {
+          "headline": "Predictable fold retention reveals biophysical constraints on protein evolution across 332 yeast species",
+          "source": "bioRxiv evolutionary biology — latest",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776557v1?rss=1",
+          "why_interesting": "New submission from E. O. Wilson’s assigned research feed (bioRxiv evolutionary biology — latest).",
+          "language": "en"
+        },
+        {
+          "headline": "How Agentic AI Can Improve Equipment Reliability and Reduce Lab Operating Costs",
+          "source": "Lab Manager",
+          "url": "https://www.labmanager.com/how-agentic-ai-can-improve-equipment-reliability-and-reduce-lab-operating-costs-36454",
+          "why_interesting": "From E. O. Wilson’s assigned discipline/guild publication (Lab Manager).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Frida Kahlo",
+      "card": "Queen of Disks",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "La Jornada (Mexico City)",
+      "items": [
+        {
+          "headline": "Willem de Kooning’s restless spirit",
+          "source": "Apollo Magazine",
+          "url": "https://apollo-magazine.com/willem-de-kooning-drawings-rijksmuseum-review/",
+          "why_interesting": "From Frida Kahlo’s assigned discipline/guild publication (Apollo Magazine).",
+          "language": "en"
+        },
+        {
+          "headline": "Tras el bombardeo de EU y las amenazas de Trump... Sheinbaum habla con Díaz-Canel; Cuba agradece el respaldo de México",
+          "source": "La Crónica de Hoy (Mexico City)",
+          "url": "https://www.cronica.com.mx/nacional/2026/12/29/tras-el-bombardeo-de-eu-y-las-amenazas-de-trump-sheinbaum-habla-con-diaz-canel-cuba-agradece-el-respaldo-de-mexico/",
+          "why_interesting": "Picked from Frida Kahlo’s assigned alternate regional paper (La Crónica de Hoy (Mexico City)).",
+          "language": "es",
+          "headline_en": "After the US bombing and Trump’s threats… Sheinbaum speaks with Díaz-Canel; Cuba thanks Mexico for its support",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.cronica.com.mx%2Fnacional%2F2026%2F12%2F29%2Ftras-el-bombardeo-de-eu-y-las-amenazas-de-trump-sheinbaum-habla-con-diaz-canel-cuba-agradece-el-respaldo-de-mexico%2F"
+        },
+        {
+          "headline": "Díaz-Canel agradece a Claudia Sheinbaum \"solidaridad y apoyo\"",
+          "source": "Milenio",
+          "url": "https://www.milenio.com/internacional/ataque-de-trump-contra-cuba-hoy-29-de-diciembre-en-vivo",
+          "why_interesting": "Picked from Frida Kahlo’s assigned alternate regional paper (Milenio).",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "member": "Coco Chanel",
+      "card": "Queen of Disks (Reversed)",
+      "group": "Disks",
+      "reversed": true,
+      "opposite": "Frida Kahlo",
+      "primary_source": "20 Minutes (France)",
+      "items": [
+        {
+          "headline": "Le corps retrouvé est à « 99 % » celui de l’adolescente Joy Valentin",
+          "source": "20 Minutes (France)",
+          "url": "https://www.20minutes.fr/societe/4272422-20261228-disparition-joy-meurthe-moselle-corps-retrouve-canal",
+          "why_interesting": "Front-page pick from Coco Chanel’s assigned local paper (20 Minutes (France)).",
+          "language": "fr",
+          "headline_en": "Body found is “99%” certain to be that of teenager Joy Valentin",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.20minutes.fr%2Fsociete%2F4272422-20261228-disparition-joy-meurthe-moselle-corps-retrouve-canal"
+        },
+        {
+          "headline": "The Vanity Metrics Reality Check",
+          "source": "Business of Fashion",
+          "url": "https://www.businessoffashion.com/articles/marketing-pr/the-vanity-metrics-reality-check/",
+          "why_interesting": "From Coco Chanel’s assigned discipline/guild publication (Business of Fashion).",
+          "language": "en"
+        },
+        {
+          "headline": "Les sept temps forts qui ont marqué l'actualité lyonnaise en 2026",
+          "source": "Lyon Capitale",
+          "url": "https://www.lyoncapitale.fr/actualite/retrospective-2026-sept-temps-forts-qui-ont-marque-l-actualite-lyonnaise-cette-annee",
+          "why_interesting": "Picked from Coco Chanel’s assigned alternate regional paper (Lyon Capitale).",
+          "language": "fr",
+          "headline_en": "The seven highlights that shaped Lyon news in 2026",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lyoncapitale.fr%2Factualite%2Fretrospective-2026-sept-temps-forts-qui-ont-marque-l-actualite-lyonnaise-cette-annee"
+        }
+      ]
+    },
+    {
+      "member": "Henry Ford",
+      "card": "Knight of Disks",
+      "group": "Disks",
+      "reversed": false,
+      "opposite": null,
+      "primary_source": "Bridge Michigan",
+      "items": [
+        {
+          "headline": "Data centers, deer, energy: 5 Michigan environment stories to watch in 2027",
+          "source": "Bridge Michigan",
+          "url": "https://bridgemi.com/outdoors-life/data-centers-deer-energy-5-michigan-environment-stories-to-watch-in-2027/",
+          "why_interesting": "Front-page pick from Henry Ford’s assigned local paper (Bridge Michigan).",
+          "language": "en"
+        },
+        {
+          "headline": "How Mexico More Than Tripled Its Minimum Wage in Eight Years Without Triggering the Economic Disaster Many Had Predicted",
+          "source": "naked capitalism",
+          "url": "https://www.nakedcapitalism.com/2026/12/how-mexico-more-than-tripled-its-minimum-wage-in-eight-years-without-triggering-the-economic-disaster-many-had-predicted.html",
+          "why_interesting": "From Henry Ford’s assigned discipline/guild publication (naked capitalism).",
+          "language": "en"
+        },
+        {
+          "headline": "Michigan’s Democratic trifecta could help move the US away from the Electoral College",
+          "source": "Michigan Advance",
+          "url": "https://michiganadvance.com/2026/12/29/michigans-democratic-trifecta-could-move-the-u-s-away-from-the-electoral-college/",
+          "why_interesting": "Picked from Henry Ford’s assigned alternate regional paper (Michigan Advance).",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

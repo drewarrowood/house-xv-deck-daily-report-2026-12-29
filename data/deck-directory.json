@@ -1,0 +1,2705 @@
+{
+  "title": "House XV deck newspaper directory",
+  "date": "2026-12-29",
+  "scope": "deck-only",
+  "members": 85,
+  "upright_members": 72,
+  "reversed_members": 13,
+  "vacant_upright_seats": [
+    "8 of Wands · Swiftness (unminted)",
+    "Princess of Wands (open)",
+    "Prince of Wands (open; Lord Byron assigned, unminted)",
+    "9 of Cups · Happiness (open)",
+    "4 of Swords · Truce (open)",
+    "7 of Swords · Futility (open)"
+  ],
+  "excluded_non_deck_members": 4,
+  "distinct_primary_publications": 85,
+  "members_with_feed": 39,
+  "non_english_sources": 115,
+  "source_links_total": 304,
+  "records": [
+    {
+      "group": "Major Arcana",
+      "member": "Richard Feynman",
+      "card": "0 The Fool",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Berkeleyside",
+        "url": "https://www.berkeleyside.org/",
+        "lang": "English",
+        "access": "Free nonprofit local news"
+      },
+      "alternates": [
+        {
+          "name": "Los Alamos Reporter",
+          "url": "https://losalamosreporter.com/",
+          "access": "Free; sampled articles readable"
+        },
+        {
+          "name": "CalMatters",
+          "url": "https://calmatters.org/",
+          "access": "Free nonprofit state news"
+        }
+      ],
+      "feed": {
+        "name": "arXiv quant-ph — new submissions",
+        "url": "https://arxiv.org/list/quant-ph/new"
+      },
+      "guild": {
+        "name": "Physics World",
+        "url": "https://physicsworld.com/"
+      },
+      "why": "Bay Area local news for the Caltech physicist, with the Los Alamos Reporter for his wartime laboratory years."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Kary Mullis",
+      "card": "0 The Fool (Reversed)",
+      "reversed": true,
+      "opposite": "Richard Feynman",
+      "language": "English",
+      "primary": {
+        "name": "NC Newsline",
+        "url": "https://ncnewsline.com/",
+        "lang": "English",
+        "access": "Free nonprofit state news"
+      },
+      "alternates": [
+        {
+          "name": "The Daily Californian (Berkeley)",
+          "url": "https://www.dailycal.org/",
+          "access": "Free student daily"
+        },
+        {
+          "name": "The Oaklandside",
+          "url": "https://oaklandside.org/",
+          "access": "Free nonprofit; sampled articles readable"
+        }
+      ],
+      "feed": {
+        "name": "PubMed — polymerase chain reaction, newest first",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=polymerase+chain+reaction&sort=date"
+      },
+      "guild": {
+        "name": "C&EN",
+        "url": "https://cen.acs.org/"
+      },
+      "why": "North Carolina state news for the Lenoir-born chemist, with Berkeley news for his California years."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Benjamin Franklin",
+      "card": "I The Magus",
+      "reversed": false,
+      "opposite": null,
+      "language": "English; read French",
+      "primary": {
+        "name": "Billy Penn (Philadelphia)",
+        "url": "https://billypenn.com/",
+        "lang": "English",
+        "access": "Free nonprofit local news"
+      },
+      "alternates": [
+        {
+          "name": "PhillyVoice",
+          "url": "https://www.phillyvoice.com/",
+          "access": "Free; sampled articles readable"
+        },
+        {
+          "name": "Pennsylvania Capital-Star",
+          "url": "https://penncapital-star.com/",
+          "access": "Free nonprofit state news"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Publishers Weekly",
+        "url": "https://www.publishersweekly.com/"
+      },
+      "why": "Philadelphia local news for the printer, publisher, and postmaster of Philadelphia."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Enheduanna",
+      "card": "II High Priestess",
+      "reversed": false,
+      "opposite": null,
+      "language": "Sumerian (with Akkadian)",
+      "primary": {
+        "name": "Rudaw Arabic (رووداو)",
+        "url": "https://www.rudawarabia.net/arabic",
+        "lang": "Arabic",
+        "access": "Free; sampled articles readable",
+        "language_code": "ar",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rudawarabia.net%2Farabic"
+      },
+      "alternates": [
+        {
+          "name": "Al-Quds (جريدة القدس)",
+          "url": "https://alquds.com/ar/",
+          "access": "Homepage readable",
+          "language_code": "ar",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Falquds.com%2Far%2F"
+        },
+        {
+          "name": "Addustour (الدستور, Jordan)",
+          "url": "https://www.addustour.com/",
+          "access": "Free; sampled articles readable",
+          "language_code": "ar",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.addustour.com%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Middle East Institute",
+        "url": "https://www.mei.edu/"
+      },
+      "why": "An Arabic daily published from Iraq, the land of Ur, for the Sumerian priestess and poet. No Sumerian daily exists, so the living language of the region stands in."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Wu Zetian",
+      "card": "III Empress",
+      "reversed": false,
+      "opposite": null,
+      "language": "Classical Chinese",
+      "primary": {
+        "name": "Beijing News (新京报)",
+        "url": "https://www.bjnews.com.cn/",
+        "lang": "Chinese",
+        "access": "Free; homepage readable",
+        "language_code": "zh",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.bjnews.com.cn%2F"
+      },
+      "alternates": [
+        {
+          "name": "Jiemian (界面新闻)",
+          "url": "https://www.jiemian.com/",
+          "access": "Free",
+          "language_code": "zh",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.jiemian.com%2F"
+        },
+        {
+          "name": "China News Service (中国新闻网)",
+          "url": "https://www.chinanews.com.cn/",
+          "access": "Free",
+          "language_code": "zh",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.chinanews.com.cn%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Lapham's Quarterly",
+        "url": "https://www.laphamsquarterly.org/"
+      },
+      "why": "A mainland Beijing daily, in Chinese, for the Tang empress."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Chairman Mao",
+      "card": "IV Emperor",
+      "reversed": false,
+      "opposite": null,
+      "language": "Chinese",
+      "primary": {
+        "name": "People's Daily (人民日报)",
+        "url": "https://paper.people.com.cn/",
+        "lang": "Chinese",
+        "access": "Free digital edition of 28 Dec 2026 readable",
+        "language_code": "zh",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fpaper.people.com.cn%2F"
+      },
+      "alternates": [
+        {
+          "name": "China Daily",
+          "url": "https://www.chinadaily.com.cn/",
+          "access": "Free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Jacobin",
+        "url": "https://jacobin.com/"
+      },
+      "why": "The mainland People's Daily, with Southern Weekly beside it."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Confucius",
+      "card": "IV The Emperor (Reversed)",
+      "reversed": true,
+      "opposite": "Chairman Mao",
+      "language": "Classical Chinese",
+      "primary": {
+        "name": "Guangming Daily (光明日报 / 光明网)",
+        "url": "https://www.gmw.cn/",
+        "lang": "Chinese",
+        "access": "Free; homepage readable",
+        "language_code": "zh",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.gmw.cn%2F"
+      },
+      "alternates": [
+        {
+          "name": "Southern Weekly (南方周末)",
+          "url": "https://www.infzm.com/",
+          "access": "Homepage readable",
+          "language_code": "zh",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.infzm.com%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Open Culture",
+        "url": "https://www.openculture.com/"
+      },
+      "why": "Guangming Daily, the mainland daily of culture and scholarship, for the teacher of Lu."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Augustine of Hippo",
+      "card": "V Hierophant",
+      "reversed": false,
+      "opposite": null,
+      "language": "Latin (late antique)",
+      "primary": {
+        "name": "L'Osservatore Romano",
+        "url": "https://www.osservatoreromano.va/it.html",
+        "lang": "Italian",
+        "access": "Homepage readable",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.osservatoreromano.va%2Fit.html"
+      },
+      "alternates": [
+        {
+          "name": "La Stampa (Turin)",
+          "url": "https://www.lastampa.it/",
+          "access": "Some articles free, some paid",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lastampa.it%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "The Pillar",
+        "url": "https://www.pillarcatholic.com/"
+      },
+      "why": "The Vatican's Italian daily, for the Latin church father."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Abelard & Héloïse",
+      "card": "VI The Lovers (one card, two faces)",
+      "reversed": false,
+      "opposite": null,
+      "language": "Latin (their letters); French milieu",
+      "primary": {
+        "name": "La Croix",
+        "url": "https://www.la-croix.com/",
+        "lang": "French",
+        "access": "Some articles free, some paid",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.la-croix.com%2F"
+      },
+      "alternates": [
+        {
+          "name": "La DH (Brussels)",
+          "url": "https://www.dhnet.be/",
+          "access": "Some articles free, some paid",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.dhnet.be%2F"
+        },
+        {
+          "name": "La Liberté (Fribourg)",
+          "url": "https://www.laliberte.ch/",
+          "access": "Some articles free, some paid",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.laliberte.ch%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "National Catholic Reporter",
+        "url": "https://www.ncronline.org/"
+      },
+      "why": "French Catholic daily for the Latin letters of the two, who lived in the French church world."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Curtis LeMay",
+      "card": "VII Chariot",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Stars and Stripes",
+        "url": "https://www.stripes.com/",
+        "lang": "English",
+        "access": "Free military newspaper; sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "Ohio Capital Journal",
+          "url": "https://ohiocapitaljournal.com/",
+          "access": "Free nonprofit state news"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Air & Space Forces Magazine",
+        "url": "https://www.airandspaceforces.com/"
+      },
+      "why": "The U.S. military's own newspaper, with Ohio news for the Columbus-born airman."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Hannah Arendt",
+      "card": "VIII Adjustment",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; wrote also in English",
+      "primary": {
+        "name": "taz (Berlin)",
+        "url": "https://taz.de/",
+        "lang": "German",
+        "access": "Free to read; sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Ftaz.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.berliner-zeitung.de%2F"
+        },
+        {
+          "name": "watson (Switzerland)",
+          "url": "https://www.watson.ch/",
+          "access": "Free; sampled articles readable",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.watson.ch%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "The New York Review of Books",
+        "url": "https://www.nybooks.com/"
+      },
+      "why": "Berlin daily for the political thinker who wrote in German and later lived in New York."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Kurt Gödel",
+      "card": "IX Hermit",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; later English",
+      "primary": {
+        "name": "Der Standard (Vienna)",
+        "url": "https://www.derstandard.at/",
+        "lang": "German",
+        "access": "Free; some articles Standard+",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.derstandard.at%2F"
+      },
+      "alternates": [],
+      "feed": {
+        "name": "arXiv math.LO (Logic) — new submissions",
+        "url": "https://arxiv.org/list/math.LO/new"
+      },
+      "guild": {
+        "name": "Not Even Wrong (Peter Woit)",
+        "url": "https://www.math.columbia.edu/~woit/wordpress/"
+      },
+      "why": "Vienna daily for the logician of the Vienna years."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "John von Neumann",
+      "card": "IX The Hermit (Reversed)",
+      "reversed": true,
+      "opposite": "Kurt Gödel",
+      "language": "Hungarian, German, English",
+      "primary": {
+        "name": "WELT",
+        "url": "https://www.welt.de/",
+        "lang": "German",
+        "access": "Some articles free; sampled regional articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.welt.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Rheinische Post (Düsseldorf)",
+          "url": "https://rp-online.de/",
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Frp-online.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv cs.GT — new submissions",
+        "url": "https://arxiv.org/list/cs.GT/new"
+      },
+      "guild": {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/"
+      },
+      "why": "German daily for the Budapest-born mathematician who wrote in German."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Blaise Pascal",
+      "card": "X Fortune",
+      "reversed": false,
+      "opposite": null,
+      "language": "French; Latin",
+      "primary": {
+        "name": "actu.fr (Clermont-Ferrand / Auvergne)",
+        "url": "https://actu.fr/auvergne-rhone-alpes/clermont-ferrand_63113",
+        "lang": "French",
+        "access": "Free local news; homepage verified 200",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Factu.fr%2Fauvergne-rhone-alpes%2Fclermont-ferrand_63113"
+      },
+      "alternates": [
+        {
+          "name": "Le Temps (Geneva)",
+          "url": "https://www.letemps.ch/",
+          "access": "Homepage verified 200; metered",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.letemps.ch%2F"
+        },
+        {
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/",
+          "access": "Homepage verified 200; metered",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.latribune.fr%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv math.ST (Statistics Theory) — new submissions",
+        "url": "https://arxiv.org/list/math.ST/new"
+      },
+      "guild": {
+        "name": "Plus Magazine (Cambridge)",
+        "url": "https://plus.maths.org/content/"
+      },
+      "why": "Local news for Clermont-Ferrand, Pascal’s birthplace in Auvergne, paired with arXiv statistics theory and Cambridge’s mathematics magazine."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Lou Andreas-Salomé",
+      "card": "XI Lust",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; Russian-born",
+      "primary": {
+        "name": "nd.Aktuell (Berlin)",
+        "url": "https://www.nd-aktuell.de/",
+        "lang": "German",
+        "access": "Sampled articles readable",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nd-aktuell.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Kreiszeitung (Syke)",
+          "url": "https://www.kreiszeitung.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.kreiszeitung.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "medRxiv psychiatry and clinical psychology — latest",
+        "url": "https://www.medrxiv.org/collection/psychiatry-and-clinical-psychology"
+      },
+      "guild": {
+        "name": "Lion's Roar",
+        "url": "https://www.lionsroar.com/"
+      },
+      "why": "Berlin daily for the writer and psychoanalyst who lived in Berlin."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Ludwig Wittgenstein",
+      "card": "XII The Hanged Man",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; wrote also in English",
+      "primary": {
+        "name": "Wiener Zeitung",
+        "url": "https://www.wienerzeitung.at/",
+        "lang": "German",
+        "access": "Free; homepage and articles readable",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wienerzeitung.at%2F"
+      },
+      "alternates": [
+        {
+          "name": "Kleine Zeitung (Graz)",
+          "url": "https://www.kleinezeitung.at/",
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.kleinezeitung.at%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "JSTOR Daily",
+        "url": "https://daily.jstor.org/"
+      },
+      "why": "Vienna daily for the Viennese philosopher."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Friedrich Nietzsche",
+      "card": "XIII Death",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; classical philologist (Greek, Latin)",
+      "primary": {
+        "name": "Freie Presse (Chemnitz)",
+        "url": "https://www.freiepresse.de/",
+        "lang": "German",
+        "access": "Some articles free, some paid",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.freiepresse.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Thüringische Landeszeitung (Weimar)",
+          "url": "https://www.tlz.de/",
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tlz.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Quillette",
+        "url": "https://quillette.com/"
+      },
+      "why": "Saxon daily for the philosopher born at Röcken, near Leipzig."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Siddhartha Gautama",
+      "card": "XIII Death (Reversed)",
+      "reversed": true,
+      "opposite": "Friedrich Nietzsche",
+      "language": "Pali (and the Prakrits); Sanskrit tradition",
+      "primary": {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/",
+        "lang": "English",
+        "access": "Mostly free; some articles marked premium"
+      },
+      "alternates": [
+        {
+          "name": "Hartlepool Mail",
+          "url": "https://www.hartlepoolmail.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Buddhistdoor Global",
+        "url": "https://www.buddhistdoor.net/"
+      },
+      "why": "Indian daily for the teacher of the Gangetic plain."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "G. W. F. Hegel",
+      "card": "XIV Art",
+      "reversed": false,
+      "opposite": null,
+      "language": "German",
+      "primary": {
+        "name": "Stuttgarter Zeitung",
+        "url": "https://www.stuttgarter-zeitung.de/",
+        "lang": "German",
+        "access": "Some articles free, some paid",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.stuttgarter-zeitung.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Waldeckische Landeszeitung",
+          "url": "https://www.wlz-online.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wlz-online.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Aeon",
+        "url": "https://aeon.co/"
+      },
+      "why": "Stuttgart daily for the philosopher born in Stuttgart."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Aleister Crowley",
+      "card": "XV The Devil",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "The Standard (London)",
+        "url": "https://www.standard.co.uk/",
+        "lang": "English",
+        "access": "Free; sampled article marked free"
+      },
+      "alternates": [
+        {
+          "name": "Yorkshire Evening Post",
+          "url": "https://www.yorkshireeveningpost.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Literary Hub",
+        "url": "https://lithub.com/"
+      },
+      "why": "London daily for the writer, with Leeds news for the Yorkshire-born occultist."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Werner Von Braun",
+      "card": "XVI The Tower",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; later English",
+      "primary": {
+        "name": "Berliner Morgenpost",
+        "url": "https://www.morgenpost.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.morgenpost.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "nordbayern.de (Nürnberger Nachrichten)",
+          "url": "https://www.nordbayern.de/",
+          "access": "Sampled articles readable",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nordbayern.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "NASA Technical Reports Server — latest",
+        "url": "https://ntrs.nasa.gov/"
+      },
+      "guild": {
+        "name": "SpaceNews",
+        "url": "https://spacenews.com/"
+      },
+      "why": "Berlin daily for the rocket engineer who worked at Peenemünde and later in America."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Ada Lovelace",
+      "card": "XVII The Star",
+      "reversed": false,
+      "opposite": null,
+      "language": "English; translated French",
+      "primary": {
+        "name": "The Independent",
+        "url": "https://www.independent.co.uk/",
+        "lang": "English",
+        "access": "Free; sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "Lancashire Evening Post",
+          "url": "https://www.lep.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": {
+        "name": "arXiv cs.PL — new submissions",
+        "url": "https://arxiv.org/list/cs.PL/new"
+      },
+      "guild": {
+        "name": "The Register",
+        "url": "https://www.theregister.com/"
+      },
+      "why": "British daily, with Lancashire news for the countess whose family seat was in the north."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Marvin Minsky",
+      "card": "XVII The Star (Reversed)",
+      "reversed": true,
+      "opposite": "Ada Lovelace",
+      "language": "English",
+      "primary": {
+        "name": "Cambridge Day (Massachusetts)",
+        "url": "https://www.cambridgeday.com/",
+        "lang": "English",
+        "access": "Free; sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "The Harvard Crimson",
+          "url": "https://www.thecrimson.com/",
+          "access": "Free student daily; sampled articles readable"
+        }
+      ],
+      "feed": {
+        "name": "arXiv cs.AI — new submissions",
+        "url": "https://arxiv.org/list/cs.AI/new"
+      },
+      "guild": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/"
+      },
+      "why": "Cambridge, Massachusetts local news for the MIT scientist."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Franz Mesmer",
+      "card": "XVIII The Moon",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; worked in French in Paris",
+      "primary": {
+        "name": "Badische Zeitung (Freiburg)",
+        "url": "https://www.badische-zeitung.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.badische-zeitung.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Allgäuer Zeitung",
+          "url": "https://www.allgaeuer-zeitung.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.allgaeuer-zeitung.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "medRxiv epidemiology — latest",
+        "url": "https://www.medrxiv.org/collection/epidemiology"
+      },
+      "guild": {
+        "name": "STAT",
+        "url": "https://www.statnews.com/"
+      },
+      "why": "Baden daily for the physician born at Iznang on Lake Constance."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Elsa Schiaparelli",
+      "card": "XVIII The Moon (Reversed)",
+      "reversed": true,
+      "opposite": "Franz Mesmer",
+      "language": "Italian; worked in French",
+      "primary": {
+        "name": "Il Giornale",
+        "url": "https://www.ilgiornale.it/",
+        "lang": "Italian",
+        "access": "Sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilgiornale.it%2F"
+      },
+      "alternates": [],
+      "feed": null,
+      "guild": {
+        "name": "WWD",
+        "url": "https://wwd.com/"
+      },
+      "why": "Italian daily for the Roman-born couturière."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Wolfgang Amadeus Mozart",
+      "card": "XIX The Sun",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; Italian for opera",
+      "primary": {
+        "name": "Münchner Merkur",
+        "url": "https://www.merkur.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.merkur.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Gießener Allgemeine",
+          "url": "https://www.giessener-allgemeine.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.giessener-allgemeine.de%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Slipped Disc",
+        "url": "https://slippedisc.com/"
+      },
+      "why": "Munich daily for the Salzburg composer who worked in Munich and Vienna."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Albert Einstein",
+      "card": "XX The Aeon",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; later English",
+      "primary": {
+        "name": "Der Tagesspiegel (Berlin)",
+        "url": "https://www.tagesspiegel.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tagesspiegel.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Hamburger Morgenpost",
+          "url": "https://www.mopo.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mopo.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv gr-qc — new submissions",
+        "url": "https://arxiv.org/list/gr-qc/new"
+      },
+      "guild": {
+        "name": "Physics Today",
+        "url": "https://physicstoday.aip.org/"
+      },
+      "why": "Berlin daily for the physicist who worked at the Prussian Academy in Berlin."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Andrey Kolmogorov",
+      "card": "XX The Aeon (Reversed)",
+      "reversed": true,
+      "opposite": "Albert Einstein",
+      "language": "Russian",
+      "primary": {
+        "name": "Novaya Gazeta Europe",
+        "url": "https://novayagazeta.eu/",
+        "lang": "Russian",
+        "access": "Free; sampled articles readable",
+        "language_code": "ru",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fnovayagazeta.eu%2F"
+      },
+      "alternates": [
+        {
+          "name": "Fontanka (St Petersburg)",
+          "url": "https://www.fontanka.ru/",
+          "access": "Free; sampled articles readable",
+          "language_code": "ru",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fontanka.ru%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv math.PR (Probability) — new submissions",
+        "url": "https://arxiv.org/list/math.PR/new"
+      },
+      "guild": {
+        "name": "Quanta Magazine — Mathematics",
+        "url": "https://www.quantamagazine.org/mathematics/"
+      },
+      "why": "Russian-language daily for the Moscow mathematician."
+    },
+    {
+      "group": "Major Arcana",
+      "member": "Aristotle",
+      "card": "XXI The Universe",
+      "reversed": false,
+      "opposite": null,
+      "language": "Ancient Greek",
+      "primary": {
+        "name": "eKathimerini",
+        "url": "https://www.ekathimerini.com/",
+        "lang": "English (Greek paper)",
+        "access": "Free; sampled pages marked free"
+      },
+      "alternates": [
+        {
+          "name": "in.gr",
+          "url": "https://www.in.gr/",
+          "access": "Sampled articles marked free",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.in.gr%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Prospect",
+        "url": "https://www.prospectmagazine.co.uk/"
+      },
+      "why": "The English edition of the Athenian daily Kathimerini, for the Greek philosopher."
+    },
+    {
+      "group": "Wands",
+      "member": "Muhammad",
+      "card": "Ace of Wands",
+      "reversed": false,
+      "opposite": null,
+      "language": "Classical Arabic",
+      "primary": {
+        "name": "Asharq Al-Awsat (الشرق الأوسط)",
+        "url": "https://aawsat.com/",
+        "lang": "Arabic",
+        "access": "Free; sampled articles readable",
+        "language_code": "ar",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Faawsat.com%2F"
+      },
+      "alternates": [
+        {
+          "name": "Al Bayan (البيان, Dubai)",
+          "url": "https://www.albayan.ae/",
+          "access": "Free; sampled articles readable",
+          "language_code": "ar",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.albayan.ae%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Al-Monitor",
+        "url": "https://www.al-monitor.com/"
+      },
+      "why": "Arabic daily of the Arabian peninsula."
+    },
+    {
+      "group": "Wands",
+      "member": "Leon Trotsky",
+      "card": "2 of Wands · Dominion",
+      "reversed": false,
+      "opposite": null,
+      "language": "Russian",
+      "primary": {
+        "name": "Meduza",
+        "url": "https://meduza.io/",
+        "lang": "Russian",
+        "access": "Free; sampled articles readable",
+        "language_code": "ru",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fmeduza.io%2F"
+      },
+      "alternates": [
+        {
+          "name": "Moskovsky Komsomolets",
+          "url": "https://www.mk.ru/",
+          "access": "Free; sampled articles readable",
+          "language_code": "ru",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mk.ru%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Boston Review",
+        "url": "https://www.bostonreview.net/"
+      },
+      "why": "Independent Russian-language daily."
+    },
+    {
+      "group": "Wands",
+      "member": "Immanuel Kant",
+      "card": "3 of Wands · Virtue",
+      "reversed": false,
+      "opposite": null,
+      "language": "German",
+      "primary": {
+        "name": "WAZ (Essen)",
+        "url": "https://www.waz.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.waz.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Westdeutsche Zeitung (Wuppertal)",
+          "url": "https://www.wz.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wz.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Inside Higher Ed",
+        "url": "https://www.insidehighered.com/"
+      },
+      "why": "German daily. Königsberg has no free daily we could verify, so a German daily stands in."
+    },
+    {
+      "group": "Wands",
+      "member": "David Hume",
+      "card": "3 of Wands · Virtue (Reversed)",
+      "reversed": true,
+      "opposite": "Immanuel Kant",
+      "language": "English (Scots); French in Paris",
+      "primary": {
+        "name": "The Scotsman",
+        "url": "https://www.scotsman.com/",
+        "lang": "English",
+        "access": "Mostly free; some premium articles"
+      },
+      "alternates": [
+        {
+          "name": "The Star (Sheffield)",
+          "url": "https://www.thestar.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "IAI News",
+        "url": "https://iai.tv/"
+      },
+      "why": "Edinburgh daily for the Edinburgh philosopher."
+    },
+    {
+      "group": "Wands",
+      "member": "Gottfried Wilhelm Leibniz",
+      "card": "4 of Wands · Completion",
+      "reversed": false,
+      "opposite": null,
+      "language": "German, Latin, French",
+      "primary": {
+        "name": "Kölner Stadt-Anzeiger",
+        "url": "https://www.ksta.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ksta.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "IKZ (Iserlohn / westphalia)",
+          "url": "https://www.ikz-online.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ikz-online.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv math.HO (History and Overview) — new submissions",
+        "url": "https://arxiv.org/list/math.HO/new"
+      },
+      "guild": {
+        "name": "MathOverflow",
+        "url": "https://mathoverflow.net/"
+      },
+      "why": "German daily. Leibniz died in Hanover; Hanover papers were not verified free."
+    },
+    {
+      "group": "Wands",
+      "member": "Niccolò Machiavelli",
+      "card": "5 of Wands · Strife",
+      "reversed": false,
+      "opposite": null,
+      "language": "Italian (Florentine)",
+      "primary": {
+        "name": "Il Post",
+        "url": "https://www.ilpost.it/",
+        "lang": "Italian",
+        "access": "Free daily; sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilpost.it%2F"
+      },
+      "alternates": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/",
+          "access": "Free news agency",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ansa.it%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "The Conversation US",
+        "url": "https://theconversation.com/us"
+      },
+      "why": "Italian daily for the Florentine secretary."
+    },
+    {
+      "group": "Wands",
+      "member": "Marcus Tullius Cicero",
+      "card": "5 of Wands · Strife (Reversed)",
+      "reversed": true,
+      "opposite": "Niccolò Machiavelli",
+      "language": "Latin",
+      "primary": {
+        "name": "Il Messaggero (Rome)",
+        "url": "https://www.ilmessaggero.it/",
+        "lang": "Italian",
+        "access": "Sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilmessaggero.it%2F"
+      },
+      "alternates": [
+        {
+          "name": "Open",
+          "url": "https://www.open.online/",
+          "access": "Sampled articles marked free",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.open.online%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Smithsonian magazine — History",
+        "url": "https://www.smithsonianmag.com/history/"
+      },
+      "why": "Roman daily for the Roman orator."
+    },
+    {
+      "group": "Wands",
+      "member": "Martin Luther King Jr.",
+      "card": "6 of Wands · Victory",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Capital B Atlanta",
+        "url": "https://atlanta.capitalbnews.org/",
+        "lang": "English",
+        "access": "Free nonprofit local news"
+      },
+      "alternates": [
+        {
+          "name": "Rough Draft Atlanta",
+          "url": "https://roughdraftatlanta.com/",
+          "access": "Free; sampled articles readable"
+        },
+        {
+          "name": "Georgia Recorder",
+          "url": "https://georgiarecorder.com/",
+          "access": "Free nonprofit state news"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "The Nation",
+        "url": "https://www.thenation.com/"
+      },
+      "why": "Atlanta local news for the Atlanta minister."
+    },
+    {
+      "group": "Wands",
+      "member": "Lyndon B. Johnson",
+      "card": "6 of Wands · Victory (Reversed)",
+      "reversed": true,
+      "opposite": "Martin Luther King Jr.",
+      "language": "English",
+      "primary": {
+        "name": "The Texas Tribune",
+        "url": "https://www.texastribune.org/",
+        "lang": "English",
+        "access": "Free nonprofit; sampled articles marked free"
+      },
+      "alternates": [],
+      "feed": null,
+      "guild": {
+        "name": "Calculated Risk",
+        "url": "https://www.calculatedriskblog.com/"
+      },
+      "why": "Texas state news for the Texas president."
+    },
+    {
+      "group": "Wands",
+      "member": "Horatio Nelson",
+      "card": "7 of Wands · Valour",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "The News (Portsmouth)",
+        "url": "https://www.portsmouth.co.uk/",
+        "lang": "English",
+        "access": "Sampled articles marked free"
+      },
+      "alternates": [
+        {
+          "name": "Southern Daily Echo (Southampton)",
+          "url": "https://www.dailyecho.co.uk/",
+          "access": "Sampled articles readable"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Navy Times",
+        "url": "https://www.navytimes.com/"
+      },
+      "why": "Portsmouth daily, the naval port, for the admiral."
+    },
+    {
+      "group": "Wands",
+      "member": "Henry Morton Stanley",
+      "card": "9 of Wands · Strength",
+      "reversed": false,
+      "opposite": null,
+      "language": "English (Welsh-born)",
+      "primary": {
+        "name": "Nation.Cymru",
+        "url": "https://nation.cymru/",
+        "lang": "English",
+        "access": "Free; sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "Belfast News Letter",
+          "url": "https://www.newsletter.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "History Today",
+        "url": "https://www.historytoday.com/"
+      },
+      "why": "Welsh national news for the Denbigh-born journalist and explorer."
+    },
+    {
+      "group": "Wands",
+      "member": "Karl Marx",
+      "card": "10 of Wands · Oppression",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; wrote also in French and English",
+      "primary": {
+        "name": "Frankfurter Rundschau",
+        "url": "https://www.fr.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fr.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Trierischer Volksfreund",
+          "url": "https://www.volksfreund.de/",
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.volksfreund.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv econ.TH — new submissions",
+        "url": "https://arxiv.org/list/econ.TH/new"
+      },
+      "guild": {
+        "name": "Dissent",
+        "url": "https://dissentmagazine.org/"
+      },
+      "why": "Frankfurt daily; Marx edited the Neue Rheinische Zeitung in Cologne."
+    },
+    {
+      "group": "Wands",
+      "member": "Christina of Sweden",
+      "card": "Queen of Wands",
+      "reversed": false,
+      "opposite": null,
+      "language": "Swedish; French, Latin, Italian",
+      "primary": {
+        "name": "Aftonbladet",
+        "url": "https://www.aftonbladet.se/",
+        "lang": "Swedish",
+        "access": "Homepage readable; some Plus articles paid",
+        "language_code": "sv",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.aftonbladet.se%2F"
+      },
+      "alternates": [
+        {
+          "name": "Expressen",
+          "url": "https://www.expressen.se/",
+          "access": "Homepage readable",
+          "language_code": "sv",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.expressen.se%2F"
+        },
+        {
+          "name": "Dagens Nyheter",
+          "url": "https://www.dn.se/",
+          "access": "Homepage readable; some articles subscriber-only",
+          "language_code": "sv",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.dn.se%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "HistoryExtra",
+        "url": "https://www.historyextra.com/"
+      },
+      "why": "Swedish daily for the Swedish queen."
+    },
+    {
+      "group": "Wands",
+      "member": "Andrew Jackson",
+      "card": "Knight of Wands",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Tennessee Lookout",
+        "url": "https://tennesseelookout.com/",
+        "lang": "English",
+        "access": "Free nonprofit state news"
+      },
+      "alternates": [
+        {
+          "name": "Nashville Scene",
+          "url": "https://www.nashvillescene.com/",
+          "access": "Free; sampled articles readable"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Virginia Quarterly Review",
+        "url": "https://www.vqronline.org/"
+      },
+      "why": "Tennessee state news for the Tennessee planter and president."
+    },
+    {
+      "group": "Cups",
+      "member": "Hildegard of Bingen",
+      "card": "Ace of Cups",
+      "reversed": false,
+      "opposite": null,
+      "language": "Latin; German vernacular",
+      "primary": {
+        "name": "Frankfurter Neue Presse",
+        "url": "https://www.fnp.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fnp.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "HNA (Kassel)",
+          "url": "https://www.hna.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.hna.de%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Crux",
+        "url": "https://cruxnow.com/"
+      },
+      "why": "Rhine-Main daily for the abbess of Bingen."
+    },
+    {
+      "group": "Cups",
+      "member": "Plato",
+      "card": "2 of Cups · Love",
+      "reversed": false,
+      "opposite": null,
+      "language": "Ancient Greek",
+      "primary": {
+        "name": "To Vima (Το Βήμα)",
+        "url": "https://www.tovima.gr/",
+        "lang": "Greek",
+        "access": "Sampled articles marked free",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tovima.gr%2F"
+      },
+      "alternates": [
+        {
+          "name": "Naftemporiki",
+          "url": "https://www.naftemporiki.gr/",
+          "access": "Sampled articles readable",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.naftemporiki.gr%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "The Conversation",
+        "url": "https://theconversation.com/uk"
+      },
+      "why": "Athenian daily in Greek for the Athenian philosopher."
+    },
+    {
+      "group": "Cups",
+      "member": "William Shakespeare",
+      "card": "3 of Cups · Abundance",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "The i Paper",
+        "url": "https://inews.co.uk/",
+        "lang": "English",
+        "access": "Free to read online; sampled articles readable in full"
+      },
+      "alternates": [
+        {
+          "name": "Blackpool Gazette",
+          "url": "https://www.blackpoolgazette.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "The Stage",
+        "url": "https://www.thestage.co.uk/"
+      },
+      "why": "British daily, with Lancashire news, for the playwright of the London stage."
+    },
+    {
+      "group": "Cups",
+      "member": "Murasaki Shikibu",
+      "card": "4 of Cups · Luxury",
+      "reversed": false,
+      "opposite": null,
+      "language": "Japanese; read Classical Chinese",
+      "primary": {
+        "name": "Mainichi Shimbun (毎日新聞)",
+        "url": "https://mainichi.jp/",
+        "lang": "Japanese",
+        "access": "Homepage and headlines readable; some articles subscriber-only",
+        "language_code": "ja",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fmainichi.jp%2F"
+      },
+      "alternates": [
+        {
+          "name": "47NEWS (joint site of Japanese local papers)",
+          "url": "https://www.47news.jp/",
+          "access": "Free; sampled article readable",
+          "language_code": "ja",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.47news.jp%2F"
+        },
+        {
+          "name": "The Asahi Shimbun (朝日新聞)",
+          "url": "https://www.asahi.com/",
+          "access": "Homepage readable; some articles subscriber-only",
+          "language_code": "ja",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.asahi.com%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Granta",
+        "url": "https://granta.com/"
+      },
+      "why": "Japanese daily for the Heian author. Some Mainichi articles are subscriber-only."
+    },
+    {
+      "group": "Cups",
+      "member": "Dante Alighieri",
+      "card": "5 of Cups · Disappointment",
+      "reversed": false,
+      "opposite": null,
+      "language": "Italian; Latin",
+      "primary": {
+        "name": "La Nazione (Florence)",
+        "url": "https://www.lanazione.it/",
+        "lang": "Italian",
+        "access": "Free; homepage verified 200",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lanazione.it%2F"
+      },
+      "alternates": [
+        {
+          "name": "Il Resto del Carlino (Ravenna / Bologna)",
+          "url": "https://www.ilrestodelcarlino.it/",
+          "access": "Free; homepage verified 200",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilrestodelcarlino.it%2F"
+        },
+        {
+          "name": "Domani",
+          "url": "https://www.editorialedomani.it/",
+          "access": "Homepage verified 200; metered",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.editorialedomani.it%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Los Angeles Review of Books",
+        "url": "https://lareviewofbooks.org/"
+      },
+      "why": "Florence’s historic daily for the Florentine poet, with Il Resto del Carlino for Ravenna, where he lived and died in exile."
+    },
+    {
+      "group": "Cups",
+      "member": "Epicurus",
+      "card": "6 of Cups · Pleasure",
+      "reversed": false,
+      "opposite": null,
+      "language": "Ancient Greek",
+      "primary": {
+        "name": "LiFO (Athens)",
+        "url": "https://www.lifo.gr/",
+        "lang": "Greek",
+        "access": "Free Athens city and culture daily; verified 200",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lifo.gr%2F"
+      },
+      "alternates": [
+        {
+          "name": "Ethnos (Έθνος)",
+          "url": "https://www.ethnos.gr/",
+          "access": "Free; homepage verified 200",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ethnos.gr%2F"
+        },
+        {
+          "name": "News 24/7 (Athens)",
+          "url": "https://www.news247.gr/",
+          "access": "Free; homepage verified 200",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.news247.gr%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Antigone Journal",
+        "url": "https://antigonejournal.com/"
+      },
+      "why": "Athens city daily for the philosopher of the Garden, paired with PhilPapers recent additions and the classics journal Antigone."
+    },
+    {
+      "group": "Cups",
+      "member": "Marquis de Sade",
+      "card": "7 of Cups · Debauch",
+      "reversed": false,
+      "opposite": null,
+      "language": "French",
+      "primary": {
+        "name": "La Provence (Marseille)",
+        "url": "https://www.laprovence.com/",
+        "lang": "French",
+        "access": "Sampled articles marked free",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.laprovence.com%2F"
+      },
+      "alternates": [
+        {
+          "name": "Midi Libre (Montpellier)",
+          "url": "https://www.midilibre.fr/",
+          "access": "Sampled articles marked free",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.midilibre.fr%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "The Paris Review",
+        "url": "https://www.theparisreview.org/"
+      },
+      "why": "Provençal daily for the marquis of Lacoste."
+    },
+    {
+      "group": "Cups",
+      "member": "Xaviera Hollander",
+      "card": "7 of Cups · Debauch (Reversed)",
+      "reversed": true,
+      "opposite": "Marquis de Sade",
+      "language": "Dutch; wrote in English",
+      "primary": {
+        "name": "AT5 (Amsterdam)",
+        "url": "https://www.at5.nl/",
+        "lang": "Dutch",
+        "access": "Free Amsterdam local news; sampled articles readable",
+        "language_code": "nl",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.at5.nl%2F"
+      },
+      "alternates": [
+        {
+          "name": "Het Parool (Amsterdam)",
+          "url": "https://www.parool.nl/",
+          "access": "Homepage not opened this session: curl 403 and a consent wall; named as the Amsterdam alternate",
+          "language_code": "nl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.parool.nl%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "XBIZ",
+        "url": "https://www.xbiz.com/"
+      },
+      "why": "AT5 is the free Amsterdam local news service, named by Drew. Het Parool, the Amsterdam daily, refused automated checks (403), so Nederlands Dagblad is the alternate."
+    },
+    {
+      "group": "Cups",
+      "member": "Arthur Schopenhauer",
+      "card": "8 of Cups · Indolence",
+      "reversed": false,
+      "opposite": null,
+      "language": "German",
+      "primary": {
+        "name": "hessenschau (Frankfurt / Hesse)",
+        "url": "https://www.hessenschau.de/",
+        "lang": "German",
+        "access": "Free public regional news; verified 200",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.hessenschau.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Offenbach-Post (Rhein-Main)",
+          "url": "https://www.op-online.de/",
+          "access": "Free; homepage verified 200",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.op-online.de%2F"
+        },
+        {
+          "name": "Süddeutsche Zeitung",
+          "url": "https://www.sueddeutsche.de/",
+          "access": "Homepage verified 200; metered",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.sueddeutsche.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Philosophy Now",
+        "url": "https://philosophynow.org/"
+      },
+      "why": "Regional news from Frankfurt am Main and Hesse, where Schopenhauer lived and wrote for his last twenty-seven years."
+    },
+    {
+      "group": "Cups",
+      "member": "Leni Riefenstahl",
+      "card": "10 of Cups · Satiety",
+      "reversed": false,
+      "opposite": null,
+      "language": "German",
+      "primary": {
+        "name": "Berliner Kurier",
+        "url": "https://www.berliner-kurier.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.berliner-kurier.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Westfalenpost",
+          "url": "https://www.wp.de/",
+          "access": "Some articles free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wp.de%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "BFI Sight and Sound",
+        "url": "https://www.bfi.org.uk/sight-and-sound"
+      },
+      "why": "Berlin daily for the Berlin filmmaker."
+    },
+    {
+      "group": "Cups",
+      "member": "Anaïs Nin",
+      "card": "Princess of Cups",
+      "reversed": false,
+      "opposite": null,
+      "language": "French, Spanish, English (wrote in English)",
+      "primary": {
+        "name": "Le Figaro",
+        "url": "https://www.lefigaro.fr/",
+        "lang": "French",
+        "access": "Some articles free; sampled articles marked free",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lefigaro.fr%2F"
+      },
+      "alternates": [
+        {
+          "name": "Noovo Info (Québec)",
+          "url": "https://www.noovo.info/",
+          "access": "Sampled articles marked free",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.noovo.info%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Kirkus Reviews",
+        "url": "https://www.kirkusreviews.com/"
+      },
+      "why": "Paris daily for the Paris-born diarist."
+    },
+    {
+      "group": "Cups",
+      "member": "Richard Francis Burton",
+      "card": "Prince of Cups",
+      "reversed": false,
+      "opposite": null,
+      "language": "English; Arabic, Persian, Hindustani",
+      "primary": {
+        "name": "Dawn (Karachi)",
+        "url": "https://www.dawn.com/",
+        "lang": "English",
+        "access": "Free; sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "Wigan Today",
+          "url": "https://www.wigantoday.net/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/"
+      },
+      "why": "Karachi daily, for the Sindh where Burton served; Wigan Today for the English explorer."
+    },
+    {
+      "group": "Cups",
+      "member": "Sappho",
+      "card": "Queen of Cups",
+      "reversed": false,
+      "opposite": null,
+      "language": "Aeolic Greek",
+      "primary": {
+        "name": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
+        "url": "https://www.efsyn.gr/",
+        "lang": "Greek",
+        "access": "Sampled articles readable",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.efsyn.gr%2F"
+      },
+      "alternates": [
+        {
+          "name": "Ta Nea (Τα Νέα)",
+          "url": "https://www.tanea.gr/",
+          "access": "Sampled articles marked free",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tanea.gr%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Poetry Foundation",
+        "url": "https://www.poetryfoundation.org/"
+      },
+      "why": "Greek daily for the poet of Lesbos."
+    },
+    {
+      "group": "Cups",
+      "member": "Richard Wagner",
+      "card": "Knight of Cups",
+      "reversed": false,
+      "opposite": null,
+      "language": "German",
+      "primary": {
+        "name": "Mitteldeutsche Zeitung (Halle)",
+        "url": "https://www.mz.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mz.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Ostthüringer Zeitung (Gera)",
+          "url": "https://www.otz.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.otz.de%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Bachtrack",
+        "url": "https://bachtrack.com/"
+      },
+      "why": "Halle daily, in Saxony-Anhalt next to his native Leipzig, for the composer."
+    },
+    {
+      "group": "Swords",
+      "member": "René Descartes",
+      "card": "Ace of Swords",
+      "reversed": false,
+      "opposite": null,
+      "language": "French, Latin; lived in the Dutch Republic",
+      "primary": {
+        "name": "Le Progrès (Lyon)",
+        "url": "https://www.leprogres.fr/",
+        "lang": "French",
+        "access": "Some articles free, some paid",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.leprogres.fr%2F"
+      },
+      "alternates": [
+        {
+          "name": "La Dépêche du Midi (Toulouse)",
+          "url": "https://www.ladepeche.fr/",
+          "access": "Sampled articles marked free",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ladepeche.fr%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Psyche",
+        "url": "https://psyche.co/"
+      },
+      "why": "French daily for the philosopher who wrote in French."
+    },
+    {
+      "group": "Swords",
+      "member": "Desiderius Erasmus",
+      "card": "2 of Swords · Peace",
+      "reversed": false,
+      "opposite": null,
+      "language": "Latin, Greek; Dutch-born",
+      "primary": {
+        "name": "Nederlands Dagblad",
+        "url": "https://www.nd.nl/",
+        "lang": "Dutch",
+        "access": "Homepage readable; many articles subscriber-only",
+        "language_code": "nl",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nd.nl%2F"
+      },
+      "alternates": [
+        {
+          "name": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/",
+          "access": "Homepage readable; many articles subscriber-only",
+          "language_code": "nl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rd.nl%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Commonweal",
+        "url": "https://www.commonwealmagazine.org/"
+      },
+      "why": "Dutch daily for the Rotterdam-born humanist. Many articles are subscriber-only; the homepage is open."
+    },
+    {
+      "group": "Swords",
+      "member": "Mary Shelley",
+      "card": "3 of Swords · Sorrow",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Oxford Mail",
+        "url": "https://www.oxfordmail.co.uk/",
+        "lang": "English",
+        "access": "Sampled articles readable"
+      },
+      "alternates": [],
+      "feed": null,
+      "guild": {
+        "name": "Bookforum",
+        "url": "https://www.bookforum.com/"
+      },
+      "why": "Oxford daily for the novelist who lived at Marlow and in London."
+    },
+    {
+      "group": "Swords",
+      "member": "Napoleon Bonaparte",
+      "card": "5 of Swords · Defeat",
+      "reversed": false,
+      "opposite": null,
+      "language": "French; Corsican by birth",
+      "primary": {
+        "name": "Sud Ouest (Bordeaux)",
+        "url": "https://www.sudouest.fr/",
+        "lang": "French",
+        "access": "Some articles free, some paid",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.sudouest.fr%2F"
+      },
+      "alternates": [
+        {
+          "name": "L'Est Républicain",
+          "url": "https://www.estrepublicain.fr/",
+          "access": "Some articles free, some paid",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.estrepublicain.fr%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/"
+      },
+      "why": "French regional daily. Corsica's own dailies were not verified as free."
+    },
+    {
+      "group": "Swords",
+      "member": "Ronald Ross",
+      "card": "6 of Swords · Science",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/",
+        "lang": "English",
+        "access": "Sampled articles marked free"
+      },
+      "alternates": [],
+      "feed": {
+        "name": "PubMed — malaria, newest first",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=malaria&sort=date"
+      },
+      "guild": {
+        "name": "Retraction Watch",
+        "url": "https://retractionwatch.com/"
+      },
+      "why": "Indian daily for the malaria researcher who worked in Secunderabad and Calcutta."
+    },
+    {
+      "group": "Swords",
+      "member": "J. Edgar Hoover",
+      "card": "8 of Swords · Interference",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Roll Call (Capitol Hill)",
+        "url": "https://www.rollcall.com/",
+        "lang": "English",
+        "access": "Sampled articles marked free"
+      },
+      "alternates": [
+        {
+          "name": "BridgeDetroit",
+          "url": "https://www.bridgedetroit.com/",
+          "access": "Free nonprofit local news"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Just Security",
+        "url": "https://www.justsecurity.org/"
+      },
+      "why": "Capitol Hill newspaper for the long-serving director."
+    },
+    {
+      "group": "Swords",
+      "member": "Gaston Bullock Means",
+      "card": "8 of Swords · Interference (Reversed)",
+      "reversed": true,
+      "opposite": "J. Edgar Hoover",
+      "language": "English",
+      "primary": {
+        "name": "Washington City Paper",
+        "url": "https://washingtoncitypaper.com/",
+        "lang": "English",
+        "access": "Free; sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "Shields Gazette",
+          "url": "https://www.shieldsgazette.co.uk/",
+          "access": "Sampled articles marked free"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/"
+      },
+      "why": "Washington local paper for the fixer who worked the capital."
+    },
+    {
+      "group": "Swords",
+      "member": "Martin Heidegger",
+      "card": "9 of Swords · Cruelty",
+      "reversed": false,
+      "opposite": null,
+      "language": "German; read Greek",
+      "primary": {
+        "name": "Schwäbische Zeitung",
+        "url": "https://www.schwaebische.de/",
+        "lang": "German",
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.schwaebische.de%2F"
+      },
+      "alternates": [
+        {
+          "name": "Thüringer Allgemeine (Erfurt)",
+          "url": "https://www.thueringer-allgemeine.de/",
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.thueringer-allgemeine.de%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "PhilPapers recent",
+        "url": "https://philpapers.org/recent"
+      },
+      "why": "Swabian daily for the philosopher born at Meßkirch."
+    },
+    {
+      "group": "Swords",
+      "member": "Julius Caesar",
+      "card": "10 of Swords · Ruin",
+      "reversed": false,
+      "opposite": null,
+      "language": "Latin",
+      "primary": {
+        "name": "Il Tempo (Rome)",
+        "url": "https://www.iltempo.it/",
+        "lang": "Italian",
+        "access": "Free; homepage verified 200",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.iltempo.it%2F"
+      },
+      "alternates": [
+        {
+          "name": "RomaToday",
+          "url": "https://www.romatoday.it/",
+          "access": "Free Rome local news; verified 200",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.romatoday.it%2F"
+        },
+        {
+          "name": "La Repubblica",
+          "url": "https://www.repubblica.it/",
+          "access": "Homepage verified 200; metered",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.repubblica.it%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "War on the Rocks",
+        "url": "https://warontherocks.com/"
+      },
+      "why": "A Roman daily for the Roman general and statesman, paired with War on the Rocks for strategy and military affairs."
+    },
+    {
+      "group": "Swords",
+      "member": "Elisabeth of Bohemia",
+      "card": "Princess of Swords",
+      "reversed": false,
+      "opposite": null,
+      "language": "German, French, Latin, English; raised in the Dutch Republic",
+      "primary": {
+        "name": "Le Courrier (Geneva)",
+        "url": "https://lecourrier.ch/",
+        "lang": "French",
+        "access": "Sampled articles readable",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Flecourrier.ch%2F"
+      },
+      "alternates": [
+        {
+          "name": "Le Devoir (Montréal)",
+          "url": "https://www.ledevoir.com/",
+          "access": "Homepage readable; some articles subscriber",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ledevoir.com%2F"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "First Things",
+        "url": "https://firstthings.com/"
+      },
+      "why": "French-language daily; she corresponded with Descartes in French."
+    },
+    {
+      "group": "Swords",
+      "member": "Voltaire",
+      "card": "Prince of Swords",
+      "reversed": false,
+      "opposite": null,
+      "language": "French",
+      "primary": {
+        "name": "L'Humanité",
+        "url": "https://www.humanite.fr/",
+        "lang": "French",
+        "access": "Homepage readable",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.humanite.fr%2F"
+      },
+      "alternates": [
+        {
+          "name": "La Presse (Montréal)",
+          "url": "https://www.lapresse.ca/",
+          "access": "Free; homepage readable",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lapresse.ca%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Religion News Service",
+        "url": "https://religionnews.com/"
+      },
+      "why": "French daily for the French philosophe."
+    },
+    {
+      "group": "Swords",
+      "member": "Hypatia of Alexandria",
+      "card": "Queen of Swords",
+      "reversed": false,
+      "opposite": null,
+      "language": "Ancient Greek",
+      "primary": {
+        "name": "Proto Thema (Πρώτο Θέμα)",
+        "url": "https://www.protothema.gr/",
+        "lang": "Greek",
+        "access": "Sampled articles marked free",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.protothema.gr%2F"
+      },
+      "alternates": [],
+      "feed": {
+        "name": "arXiv math.AG — new submissions",
+        "url": "https://arxiv.org/list/math.AG/new"
+      },
+      "guild": {
+        "name": "MAA",
+        "url": "https://maa.org/"
+      },
+      "why": "Greek daily. Alexandria's own papers were not verified, so a Greek daily stands in."
+    },
+    {
+      "group": "Swords",
+      "member": "Bertrand Russell",
+      "card": "Knight of Swords",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/international",
+        "lang": "English",
+        "access": "Free, reader-funded, no paywall"
+      },
+      "alternates": [],
+      "feed": {
+        "name": "Daily Nous",
+        "url": "https://dailynous.com/"
+      },
+      "guild": {
+        "name": "Daily Nous",
+        "url": "https://dailynous.com/"
+      },
+      "why": "British daily, paired with Daily Nous, the philosophy profession's daily news site."
+    },
+    {
+      "group": "Disks",
+      "member": "Isaac Newton",
+      "card": "Ace of Disks",
+      "reversed": false,
+      "opposite": null,
+      "language": "English, Latin",
+      "primary": {
+        "name": "East Anglian Daily Times",
+        "url": "https://www.eadt.co.uk/",
+        "lang": "English",
+        "access": "Sampled articles readable"
+      },
+      "alternates": [],
+      "feed": {
+        "name": "arXiv physics.class-ph — new submissions",
+        "url": "https://arxiv.org/list/physics.class-ph/new"
+      },
+      "guild": {
+        "name": "Quanta Magazine — Physics",
+        "url": "https://www.quantamagazine.org/physics/"
+      },
+      "why": "East Anglian daily for the Lincolnshire-born natural philosopher of Cambridge."
+    },
+    {
+      "group": "Disks",
+      "member": "Charles Darwin",
+      "card": "2 of Disks · Change",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Norwich Evening News",
+        "url": "https://www.eveningnews24.co.uk/",
+        "lang": "English",
+        "access": "Sampled articles readable"
+      },
+      "alternates": [
+        {
+          "name": "Shropshire Star",
+          "url": "https://www.shropshirestar.com/",
+          "access": "Some articles free, some premium"
+        }
+      ],
+      "feed": {
+        "name": "arXiv q-bio.PE (Populations and Evolution) — new submissions",
+        "url": "https://arxiv.org/list/q-bio.PE/new"
+      },
+      "guild": {
+        "name": "The Scientist",
+        "url": "https://www.the-scientist.com/"
+      },
+      "why": "Norfolk daily for the naturalist of Down House; Shropshire Star for his Shrewsbury birth."
+    },
+    {
+      "group": "Disks",
+      "member": "Marie Curie",
+      "card": "3 of Disks · Work",
+      "reversed": false,
+      "opposite": null,
+      "language": "Polish, French",
+      "primary": {
+        "name": "Rzeczpospolita",
+        "url": "https://www.rp.pl/",
+        "lang": "Polish",
+        "access": "Some articles free, some paid",
+        "language_code": "pl",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rp.pl%2F"
+      },
+      "alternates": [
+        {
+          "name": "OKO.press",
+          "url": "https://oko.press/",
+          "access": "Free; homepage readable",
+          "language_code": "pl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Foko.press%2F"
+        },
+        {
+          "name": "Dziennik.pl",
+          "url": "https://www.dziennik.pl/",
+          "access": "Sampled articles marked free",
+          "language_code": "pl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.dziennik.pl%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv nucl-ex — new submissions",
+        "url": "https://arxiv.org/list/nucl-ex/new"
+      },
+      "guild": {
+        "name": "Chemistry World",
+        "url": "https://www.chemistryworld.com/"
+      },
+      "why": "Polish daily for the Warsaw-born physicist and chemist."
+    },
+    {
+      "group": "Disks",
+      "member": "Thomas Hobbes",
+      "card": "4 of Disks · Power",
+      "reversed": false,
+      "opposite": null,
+      "language": "English; Latin",
+      "primary": {
+        "name": "Gazette & Herald (Wiltshire)",
+        "url": "https://www.gazetteandherald.co.uk/",
+        "lang": "English",
+        "access": "Free local news (Malmesbury, Wiltshire); verified 200"
+      },
+      "alternates": [
+        {
+          "name": "Derbyshire Times",
+          "url": "https://www.derbyshiretimes.co.uk/",
+          "access": "Free local news (Chatsworth / Hardwick); verified 200"
+        },
+        {
+          "name": "Byline Times",
+          "url": "https://bylinetimes.com/",
+          "access": "Free; homepage verified 200"
+        }
+      ],
+      "feed": {
+        "name": "PhilPapers — recent books and articles",
+        "url": "https://philpapers.org/recent"
+      },
+      "guild": {
+        "name": "Institute for Government",
+        "url": "https://www.instituteforgovernment.org.uk/"
+      },
+      "why": "Wiltshire local news for his birthplace Malmesbury, Derbyshire Times for Chatsworth and Hardwick Hall, and Institute for Government for statecraft."
+    },
+    {
+      "group": "Disks",
+      "member": "Thomas Jefferson",
+      "card": "5 of Disks · Worry",
+      "reversed": false,
+      "opposite": null,
+      "language": "English; read French, Latin, Greek",
+      "primary": {
+        "name": "Virginia Mercury",
+        "url": "https://virginiamercury.com/",
+        "lang": "English",
+        "access": "Free nonprofit state news"
+      },
+      "alternates": [
+        {
+          "name": "The Cavalier Daily (Charlottesville)",
+          "url": "https://www.cavalierdaily.com/",
+          "access": "Free student daily; sampled articles readable"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "History News Network",
+        "url": "https://historynewsnetwork.org/"
+      },
+      "why": "Virginia state news for the Virginia planter and president."
+    },
+    {
+      "group": "Disks",
+      "member": "Grace Murray Hopper",
+      "card": "6 of Disks · Success",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Gothamist (New York)",
+        "url": "https://gothamist.com/",
+        "lang": "English",
+        "access": "Free; sampled articles marked free"
+      },
+      "alternates": [
+        {
+          "name": "The City Reporter (New York)",
+          "url": "https://www.thecityreporter.nyc/",
+          "access": "Free nonprofit; sampled articles readable"
+        },
+        {
+          "name": "amNewYork",
+          "url": "https://www.amny.com/",
+          "access": "Free; sampled article readable"
+        }
+      ],
+      "feed": {
+        "name": "arXiv cs.SE — new submissions",
+        "url": "https://arxiv.org/list/cs.SE/new"
+      },
+      "guild": {
+        "name": "Lobsters",
+        "url": "https://lobste.rs/"
+      },
+      "why": "New York local news for the Navy programmer who worked in New York."
+    },
+    {
+      "group": "Disks",
+      "member": "George C. Wallace",
+      "card": "7 of Disks · Failure",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Alabama Reflector",
+        "url": "https://alabamareflector.com/",
+        "lang": "English",
+        "access": "Free nonprofit state news"
+      },
+      "alternates": [
+        {
+          "name": "Alabama Political Reporter",
+          "url": "https://www.alreporter.com/",
+          "access": "Free; sampled articles readable"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Courthouse News",
+        "url": "https://www.courthousenews.com/"
+      },
+      "why": "Alabama state news for the Alabama governor."
+    },
+    {
+      "group": "Disks",
+      "member": "George Washington",
+      "card": "8 of Disks · Prudence",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Cardinal News (southwest Virginia)",
+        "url": "https://cardinalnews.org/",
+        "lang": "English",
+        "access": "Free; sampled articles marked free"
+      },
+      "alternates": [
+        {
+          "name": "Augusta Free Press (Virginia)",
+          "url": "https://augustafreepress.com/",
+          "access": "Free; sampled articles readable"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Mount Vernon, Lambert Institute for Digital History",
+        "url": "https://www.mountvernon.org/library/digitalhistory"
+      },
+      "why": "Virginia news for the Virginia planter and president."
+    },
+    {
+      "group": "Disks",
+      "member": "Émilie du Châtelet",
+      "card": "9 of Disks · Gain",
+      "reversed": false,
+      "opposite": null,
+      "language": "French; Latin",
+      "primary": {
+        "name": "L'Alsace",
+        "url": "https://www.lalsace.fr/",
+        "lang": "French",
+        "access": "Sampled articles marked free",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lalsace.fr%2F"
+      },
+      "alternates": [
+        {
+          "name": "L'Express",
+          "url": "https://www.lexpress.fr/",
+          "access": "Sampled articles readable",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lexpress.fr%2F"
+        }
+      ],
+      "feed": {
+        "name": "arXiv physics.hist-ph — new submissions",
+        "url": "https://arxiv.org/list/physics.hist-ph/new"
+      },
+      "guild": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/"
+      },
+      "why": "French weekly-turned-daily news site for the translator of Newton."
+    },
+    {
+      "group": "Disks",
+      "member": "Adam Smith",
+      "card": "10 of Disks · Wealth",
+      "reversed": false,
+      "opposite": null,
+      "language": "English; read French",
+      "primary": {
+        "name": "The Herald (Glasgow)",
+        "url": "https://www.heraldscotland.com/",
+        "lang": "English",
+        "access": "Homepage readable; some articles premium"
+      },
+      "alternates": [
+        {
+          "name": "The Yorkshire Post",
+          "url": "https://www.yorkshirepost.co.uk/",
+          "access": "Mostly free; some premium articles"
+        }
+      ],
+      "feed": {
+        "name": "arXiv econ.GN (General Economics) — new submissions",
+        "url": "https://arxiv.org/list/econ.GN/new"
+      },
+      "guild": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/"
+      },
+      "why": "Glasgow daily for the Kirkcaldy-born economist."
+    },
+    {
+      "group": "Disks",
+      "member": "Artemisia Gentileschi",
+      "card": "Princess of Disks",
+      "reversed": false,
+      "opposite": null,
+      "language": "Italian",
+      "primary": {
+        "name": "Il Fatto Quotidiano",
+        "url": "https://www.ilfattoquotidiano.it/",
+        "lang": "Italian",
+        "access": "Sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilfattoquotidiano.it%2F"
+      },
+      "alternates": [],
+      "feed": null,
+      "guild": {
+        "name": "Hyperallergic",
+        "url": "https://hyperallergic.com/"
+      },
+      "why": "Italian daily with culture coverage for the Roman painter."
+    },
+    {
+      "group": "Disks",
+      "member": "E. O. Wilson",
+      "card": "Prince of Disks",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "BirminghamWatch",
+        "url": "https://birminghamwatch.org/",
+        "lang": "English",
+        "access": "Free nonprofit; sampled articles readable"
+      },
+      "alternates": [],
+      "feed": {
+        "name": "bioRxiv evolutionary biology — latest",
+        "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=evolutionary_biology"
+      },
+      "guild": {
+        "name": "Lab Manager",
+        "url": "https://www.labmanager.com/"
+      },
+      "why": "Birmingham, Alabama news for the naturalist born in Birmingham."
+    },
+    {
+      "group": "Disks",
+      "member": "Frida Kahlo",
+      "card": "Queen of Disks",
+      "reversed": false,
+      "opposite": null,
+      "language": "Spanish",
+      "primary": {
+        "name": "La Jornada (Mexico City)",
+        "url": "https://www.jornada.com.mx/",
+        "lang": "Spanish",
+        "access": "Free; homepage readable",
+        "language_code": "es",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.jornada.com.mx%2F"
+      },
+      "alternates": [
+        {
+          "name": "La Crónica de Hoy (Mexico City)",
+          "url": "https://www.cronica.com.mx/",
+          "access": "Sampled articles marked free",
+          "language_code": "es",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.cronica.com.mx%2F"
+        },
+        {
+          "name": "Milenio",
+          "url": "https://www.milenio.com/",
+          "access": "Homepage readable",
+          "language_code": "es",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.milenio.com%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Apollo Magazine",
+        "url": "https://www.apollo-magazine.com/"
+      },
+      "why": "Mexico City daily for the Coyoacán painter."
+    },
+    {
+      "group": "Disks",
+      "member": "Coco Chanel",
+      "card": "Queen of Disks (Reversed)",
+      "reversed": true,
+      "opposite": "Frida Kahlo",
+      "language": "French",
+      "primary": {
+        "name": "20 Minutes (France)",
+        "url": "https://www.20minutes.fr/",
+        "lang": "French",
+        "access": "Free; sampled articles readable",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.20minutes.fr%2F"
+      },
+      "alternates": [
+        {
+          "name": "Lyon Capitale",
+          "url": "https://www.lyoncapitale.fr/",
+          "access": "Free local news",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lyoncapitale.fr%2F"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "Business of Fashion",
+        "url": "https://www.businessoffashion.com/"
+      },
+      "why": "Free French daily with fashion coverage, for the couturière."
+    },
+    {
+      "group": "Disks",
+      "member": "Henry Ford",
+      "card": "Knight of Disks",
+      "reversed": false,
+      "opposite": null,
+      "language": "English",
+      "primary": {
+        "name": "Bridge Michigan",
+        "url": "https://bridgemi.com/",
+        "lang": "English",
+        "access": "Free nonprofit state news"
+      },
+      "alternates": [
+        {
+          "name": "Michigan Advance",
+          "url": "https://michiganadvance.com/",
+          "access": "Free nonprofit state news"
+        },
+        {
+          "name": "Detroit Metro Times",
+          "url": "https://www.metrotimes.com/",
+          "access": "Free; sampled articles readable"
+        }
+      ],
+      "feed": null,
+      "guild": {
+        "name": "naked capitalism",
+        "url": "https://www.nakedcapitalism.com/"
+      },
+      "why": "Michigan state news for the Michigan manufacturer."
+    }
+  ]
+}
